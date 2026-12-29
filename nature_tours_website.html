@@ -3,45 +3,82 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>株式会社ネイチャーツアーズ | モンゴル専門ランドオペレーター・BtoB旅行手配</title>
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
+    <title>モンゴル専門ランドオペレーター・旅行会社向け現地手配｜株式会社ネイチャーツアーズ</title>
+    <meta name="description" content="株式会社ネイチャーツアーズは旅行会社向けのモンゴル専門ランドオペレーターです。団体旅行や視察の企画から、航空券、ウランバートルのホテル、テレルジのゲルキャンプ、専用車、日本語ガイドまで一括で手配します。">
+    <link rel="canonical" href="http://jamotours.com/">
+    <meta name="robots" content="max-image-preview:large">
+    <link rel="icon" href="favicon.png" type="image/png" sizes="192x192">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="og:site_name" content="株式会社ネイチャーツアーズ">
+    <meta property="og:title" content="モンゴル専門ランドオペレーター・旅行会社向け現地手配｜株式会社ネイチャーツアーズ">
+    <meta property="og:description" content="株式会社ネイチャーツアーズは旅行会社向けのモンゴル専門ランドオペレーターです。団体旅行や視察の企画から、航空券、ウランバートルのホテル、テレルジのゲルキャンプ、専用車、日本語ガイドまで一括で手配します。">
+    <meta property="og:url" content="http://jamotours.com/">
+    <meta property="og:image" content="http://jamotours.com/assets/images/ulaanbaatar-city-1600.webp">
+    <meta property="og:image:alt" content="モンゴルの首都ウランバートルの街並み">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "http://jamotours.com/#organization",
+          "name": "株式会社ネイチャーツアーズ",
+          "alternateName": "NATURE TOURS Co., Ltd",
+          "url": "http://jamotours.com/",
+          "logo": "http://jamotours.com/assets/images/nature-tours-logo.png",
+          "telephone": "+81-70-9181-9922",
+          "address": {
+            "@type": "PostalAddress",
+            "addressCountry": "JP",
+            "addressRegion": "東京都",
+            "addressLocality": "多摩市",
+            "streetAddress": "豊ヶ丘2-5"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "http://jamotours.com/#website",
+          "name": "ネイチャーツアーズ",
+          "alternateName": "Nature Tours",
+          "url": "http://jamotours.com/",
+          "inLanguage": "ja",
+          "publisher": {
+            "@id": "http://jamotours.com/#organization"
+          }
+        },
+        {
+          "@type": "WebPage",
+          "@id": "http://jamotours.com/#content",
+          "url": "http://jamotours.com/",
+          "name": "モンゴル専門ランドオペレーター・旅行会社向け現地手配",
+          "headline": "モンゴル専門ランドオペレーター・旅行会社向け現地手配",
+          "description": "株式会社ネイチャーツアーズは旅行会社向けのモンゴル専門ランドオペレーターです。団体旅行や視察の企画から、航空券、ウランバートルのホテル、テレルジのゲルキャンプ、専用車、日本語ガイドまで一括で手配します。",
+          "inLanguage": "ja",
+          "image": "http://jamotours.com/assets/images/ulaanbaatar-city-1600.webp",
+          "isPartOf": {
+            "@id": "http://jamotours.com/#website"
+          },
+          "publisher": {
+            "@id": "http://jamotours.com/#organization"
+          },
+          "author": {
+            "@id": "http://jamotours.com/#organization"
+          }
+        }
+      ]
+    }
+    </script>
+    <link rel="stylesheet" href="assets/site.css">
     <!-- FontAwesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <!-- Google Fonts: Noto Sans JP & Noto Serif JP -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700;900&family=Noto+Serif+JP:wght@400;600;700&display=swap" rel="stylesheet">
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        brand: {
-                            50: '#f0fdf4',
-                            100: '#dcfce7',
-                            600: '#16a34a',
-                            800: '#166534',
-                            900: '#1b4332', /* Deep Steppe Green */
-                            dark: '#0f291e'
-                        },
-                        gold: {
-                            400: '#e5ab58',
-                            500: '#d4a373', /* Nomadic Ochre/Gold */
-                            600: '#c58b2a',
-                            700: '#996715'
-                        },
-                        sand: '#fbf9f5'
-                    },
-                    fontFamily: {
-                        sans: ['"Noto Sans JP"', 'sans-serif'],
-                        serif: ['"Noto Serif JP"', 'serif'],
-                    }
-                }
-            }
-        }
-    </script>
     <style>
+        html { scroll-padding-top: 6rem; }
         .hero-bg {
             background: #111111;
         }
@@ -51,8 +88,6 @@
             opacity: 0;
             transform: scale(1.04);
             transition: opacity 700ms ease, transform 7000ms ease;
-            background-position: center;
-            background-size: cover;
             pointer-events: none;
         }
         .hero-slide.is-active {
@@ -60,8 +95,6 @@
             transform: scale(1);
         }
         .hero-slide:nth-child(5) {
-            background-size: contain;
-            background-repeat: no-repeat;
             background-color: #111111;
         }
         .hero-dot[aria-current="true"] {
@@ -197,10 +230,10 @@
 <body class="font-sans text-gray-800 bg-sand leading-relaxed antialiased selection:bg-gold-500 selection:text-white">
 
     <!-- Top Announcement Bar -->
-    <div class="bg-brand- dark text-gold-400 text-xs sm:text-sm py-2 px-4 bg-brand-900 border-b border-gold-600/30">
+    <div class="text-gold-400 text-xs sm:text-sm py-2 px-4 bg-brand-900 border-b border-gold-600/30">
         <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
             <div class="flex items-center gap-2 text-center sm:text-left">
-                <span class="bg-gold-600 text-white text-xs px-2 py-0.5 rounded font-bold">最新情報</span>
+                <span class="shrink-0 bg-gold-600 text-white text-xs px-2 py-0.5 rounded font-bold">最新情報</span>
                 <span class="text-gray-200">【貴社だけのモンゴルツアー企画をサポート】2027年度のツアー企画受付中</span>
             </div>
             <div class="flex items-center gap-4 text-xs">
@@ -220,11 +253,11 @@
                 
                 <!-- Logo -->
                 <a href="#" class="flex items-center gap-3 group">
-                    <div class="w-24 h-14 sm:w-28 sm:h-16 flex items-center justify-center overflow-hidden group-hover:scale-105 transition-transform duration-300">
-                        <img src="assets/images/nature-tours-logo.png" alt="Nature Tours ロゴ" class="h-full w-full object-contain" width="1699" height="926">
+                    <div class="w-16 h-14 sm:w-28 sm:h-16 flex items-center justify-center overflow-hidden group-hover:scale-105 transition-transform duration-300">
+                        <img src="assets/images/logo.webp" alt="Nature Tours ロゴ" class="h-full w-full object-contain" width="336" height="183">
                     </div>
                     <div>
-                        <div class="font-serif font-bold text-xl sm:text-2xl text-brand-900 tracking-tight">株式会社ネイチャーツアーズ</div>
+                        <div class="font-serif font-bold text-base sm:text-2xl text-brand-900 tracking-tight">株式会社ネイチャーツアーズ</div>
                         <div class="text-[10px] sm:text-xs text-gold-600 font-semibold tracking-wider uppercase">NATURE TOURS Co., Ltd</div>
                     </div>
                 </a>
@@ -267,15 +300,17 @@
         </div>
     </header>
 
+    <main>
     <!-- Hero Section -->
     <section id="home" class="hero-bg relative min-h-[620px] flex items-center text-white py-20 px-4 sm:px-6 lg:px-8 overflow-hidden">
         <div id="hero-slides" class="absolute inset-0" aria-hidden="true">
-            <div class="hero-slide is-active" style="background-image: url('assets/images/ulaanbaatar-city.jpg');"></div>
-            <div class="hero-slide" style="background-image: url('assets/images/ulaanbaatar-airport.jpg?v=20261121-2');"></div>
-            <div class="hero-slide" style="background-image: url('assets/images/mongolian-railway.jpg');"></div>
-            <div class="hero-slide" style="background-image: url('assets/images/car-mongolia-hero.jpg');"></div>
-            <div class="hero-slide" style="background-image: url('assets/images/mongolian-star.jpg');"></div>
+            <img class="hero-slide is-active w-full h-full object-cover" src="assets/images/ulaanbaatar-city-1600.webp" srcset="assets/images/ulaanbaatar-city-800.webp 800w, assets/images/ulaanbaatar-city-1600.webp 1600w" sizes="100vw" alt="" fetchpriority="high" decoding="async">
+            <img class="hero-slide w-full h-full object-cover" src="assets/images/ulaanbaatar-airport-1600.webp" srcset="assets/images/ulaanbaatar-airport-800.webp 800w, assets/images/ulaanbaatar-airport-1600.webp 1600w" sizes="100vw" alt="" fetchpriority="low" decoding="async">
+            <img class="hero-slide w-full h-full object-cover" src="assets/images/mongolian-railway-1600.webp" srcset="assets/images/mongolian-railway-800.webp 800w, assets/images/mongolian-railway-1600.webp 1600w" sizes="100vw" alt="" fetchpriority="low" decoding="async">
+            <img class="hero-slide w-full h-full object-cover" src="assets/images/car-mongolia-hero-1600.webp" srcset="assets/images/car-mongolia-hero-800.webp 800w, assets/images/car-mongolia-hero-1600.webp 1600w" sizes="100vw" alt="" fetchpriority="low" decoding="async">
+            <img class="hero-slide w-full h-full object-contain" src="assets/images/mongolian-star-1600.webp" srcset="assets/images/mongolian-star-800.webp 800w, assets/images/mongolian-star-1600.webp 1600w" sizes="100vw" alt="" fetchpriority="low" decoding="async">
         </div>
+        <div class="absolute inset-0 bg-gradient-to-r from-black/60 via-black/25 to-transparent pointer-events-none"></div>
         <div class="absolute inset-0 pattern-overlay opacity-30 pointer-events-none"></div>
         
         <div class="max-w-7xl mx-auto w-full relative z-10">
@@ -286,9 +321,10 @@
                 </div>
                 
                 <!-- Main Catchphrase -->
-                <h1 id="hero-title" class="font-serif text-3xl sm:text-4xl md:text-5xl font-bold leading-tight mb-6 tracking-normal">
+                <h1 class="font-bold text-base sm:text-xl mb-3">旅行会社向け モンゴル専門ランドオペレーター</h1>
+                <p id="hero-title" class="font-serif text-3xl sm:text-4xl md:text-5xl font-bold leading-tight mb-6 tracking-normal">
                     ウランバートル市内ホテル予約
-                </h1>
+                </p>
                 
                 <!-- Subhead -->
                 <p id="hero-description" class="text-lg sm:text-xl text-gray-200 font-light mb-8 leading-relaxed">
@@ -301,7 +337,7 @@
                         お見積り・企画のご相談 <i class="fa-solid fa-arrow-right"></i>
                     </a>
                     <a href="#services" class="bg-white/10 hover:bg-white/20 backdrop-blur-md text-white font-medium px-6 py-4 rounded-xl border border-white/30 transition-all duration-300 flex items-center gap-2 text-base">
-                        事業手配内容を見る <i class="fa-solid fa-chevron-down"></i>
+                        手配できるサービスを見る <i class="fa-solid fa-chevron-down"></i>
                     </a>
                 </div>
             </div>
@@ -329,7 +365,8 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-8">
                 <span class="text-xs font-bold uppercase tracking-widest text-gold-600">Core Services</span>
-                <h2 class="font-serif text-2xl sm:text-3xl font-bold text-brand-900 mt-1">ワンストップ手配事業</h2>
+                <h2 class="font-serif text-2xl sm:text-3xl font-bold text-brand-900 mt-1">モンゴル旅行の企画・現地手配</h2>
+                <p class="mt-4 text-gray-600 text-sm sm:text-base leading-loose">ネイチャーツアーズは、旅行会社様のモンゴルツアー企画を支援します。<br class="hidden sm:block">団体旅行や視察の一括手配から、日本語ガイドや専用車のみのご依頼まで承ります。</p>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -390,7 +427,7 @@
                     <div>
                         <span class="text-[11px] font-semibold text-gold-700 block uppercase">Rent Car Service</span>
                         <h3 class="font-bold text-gray-900 text-base">モンゴル専用車・バス手配事業</h3>
-                        <p class="text-xs text-gray-600 mt-1">バス、Haice、4WDジープ・セダンまで完備</p>
+                        <p class="text-xs text-gray-600 mt-1">バス、ハイエース、4WDジープ・セダンまで完備</p>
                     </div>
                 </a>
 
@@ -517,9 +554,9 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-3xl mx-auto mb-12">
                 <span class="text-gold-600 font-bold text-xs uppercase tracking-widest">Our Business Details</span>
-                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brand-900 mt-2">事業内容詳細</h2>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brand-900 mt-2">モンゴルの現地手配・航空券・宿泊予約</h2>
                 <p class="text-gray-600 mt-3 text-sm sm:text-base">
-                    各事業カテゴリを選択して詳細な手配内容をご確認いただけます。
+                    各項目を選ぶと手配内容をご覧いただけます。<a class="underline text-brand-900" href="#guides">行程例・見積もり依頼の書き方</a>
                 </p>
             </div>
 
@@ -612,19 +649,19 @@
 
                             <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-6">
                                 <div class="bg-white p-3 rounded-xl border flex flex-col items-center justify-center gap-2" title="MIATモンゴル航空">
-                                    <img src="assets/images/miat-mongolian-airlines.png" alt="MIATモンゴル航空" class="h-10 w-full object-contain">
+                                    <img loading="lazy" decoding="async" src="assets/images/miat-mongolian-airlines.png" alt="MIATモンゴル航空" class="h-10 w-full object-contain">
                                     <span class="text-center text-[11px] font-bold text-brand-900">MIATモンゴル航空</span>
                                 </div>
                                 <div class="bg-white p-3 rounded-xl border flex flex-col items-center justify-center gap-2" title="アエロモンゴリア航空">
-                                    <img src="assets/images/aero-mongolia.png" alt="アエロモンゴリア航空" class="h-10 w-full object-contain">
+                                    <img loading="lazy" decoding="async" src="assets/images/aero-mongolia.png" alt="アエロモンゴリア航空" class="h-10 w-full object-contain">
                                     <span class="text-center text-[11px] font-bold text-brand-900">アエロモンゴリア航空</span>
                                 </div>
                                 <div class="bg-white p-3 rounded-xl border flex flex-col items-center justify-center gap-2" title="ユナイテッド航空">
-                                    <img src="assets/images/united-airlines.png" alt="ユナイテッド航空" class="h-10 w-full object-contain">
+                                    <img loading="lazy" decoding="async" src="assets/images/united-airlines.png" alt="ユナイテッド航空" class="h-10 w-full object-contain">
                                     <span class="text-center text-[11px] font-bold text-brand-900">ユナイテッド航空</span>
                                 </div>
                                 <div class="bg-white p-3 rounded-xl border flex flex-col items-center justify-center gap-2" title="フンヌエアー航空">
-                                    <img src="assets/images/hunnu-air.png" alt="フンヌエアー航空" class="h-10 w-full object-contain">
+                                    <img loading="lazy" decoding="async" src="assets/images/hunnu-air.png" alt="フンヌエアー航空" class="h-10 w-full object-contain">
                                     <span class="text-center text-[11px] font-bold text-brand-900">フンヌエアー航空</span>
                                 </div>
                             </div>
@@ -854,6 +891,35 @@
         </div>
     </section>
 
+    <section id="guides" class="py-16 bg-sand">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-center font-serif font-bold text-brand-900 text-2xl sm:text-3xl mb-8">旅行会社様向け モンゴル手配ガイド</h2>
+            <div class="grid md:grid-cols-3 gap-6">
+                <a href="mongolia-tour-planning.html" class="group bg-white rounded-2xl overflow-hidden border border-gray-200 hover:shadow-md transition-shadow">
+                    <img loading="lazy" decoding="async" src="assets/images/ulaanbaatar-airport-800.webp" alt="ウランバートルの空港" class="w-full h-44 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-serif text-xl font-bold text-brand-900 group-hover:underline">モンゴル団体旅行の企画と現地手配</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed mt-3">ウランバートルとテレルジを巡る3泊4日の行程例と、日本語ガイドの依頼方法。</p>
+                    </div>
+                </a>
+                <a href="ulaanbaatar-hotel-ger-camp.html" class="group bg-white rounded-2xl overflow-hidden border border-gray-200 hover:shadow-md transition-shadow">
+                    <img loading="lazy" decoding="async" src="assets/images/mongolian-star-800.webp" alt="モンゴルの夜空に広がる星" class="w-full h-44 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-serif text-xl font-bold text-brand-900 group-hover:underline">ウランバートルのホテルとテレルジのゲルキャンプ予約</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed mt-3">市内と草原で泊まり分けるときの部屋割り、設備、食事の確認項目。</p>
+                    </div>
+                </a>
+                <a href="mongolia-private-car-bus.html" class="group bg-white rounded-2xl overflow-hidden border border-gray-200 hover:shadow-md transition-shadow">
+                    <img loading="lazy" decoding="async" src="assets/images/car-mongolia-hero-800.webp" alt="モンゴルでの専用車による移動" class="w-full h-44 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-serif text-xl font-bold text-brand-900 group-hover:underline">モンゴルの空港送迎・専用車・貸切バス手配</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed mt-3">乗車人数とスーツケースの数から、空港送迎や郊外観光の車両を選ぶ方法。</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
     <!-- Corporate Philosophy Section -->
     <section id="philosophy" class="py-20 bg-brand-900 text-white relative overflow-hidden">
         <div class="absolute inset-0 pattern-overlay opacity-20 pointer-events-none"></div>
@@ -962,7 +1028,7 @@
                                 <i class="fa-brands fa-line text-sm"></i> スタッフへLINE直接連絡
                             </button>
                         </div>
-                        <img src="assets/images/nature-tours-logo.png" alt="Nature Tours ロゴ" class="h-16 w-28 shrink-0 object-contain" width="1699" height="926">
+                        <img loading="lazy" decoding="async" src="assets/images/logo.webp" alt="Nature Tours ロゴ" class="h-16 w-28 shrink-0 object-contain" width="336" height="183">
                     </div>
                 </div>
 
@@ -971,7 +1037,7 @@
                     <span class="text-gold-600 font-bold text-xs uppercase tracking-widest block mb-1">Overview</span>
                     <div class="mb-6 flex items-center gap-4">
                         <h2 class="font-serif text-2xl font-bold text-brand-900">会社概要</h2>
-                        <img src="assets/images/nature-tours-logo.png" alt="Nature Tours ロゴ" class="h-16 w-28 shrink-0 object-contain" width="1699" height="926">
+                        <img loading="lazy" decoding="async" src="assets/images/logo.webp" alt="Nature Tours ロゴ" class="h-16 w-28 shrink-0 object-contain" width="336" height="183">
                     </div>
 
                     <div class="divide-y divide-gray-100 text-xs sm:text-sm">
@@ -1144,67 +1210,67 @@
             <div class="partner-marquee">
                 <div class="partner-marquee-track">
                 <div class="h-16 rounded-xl border border-gray-100 bg-sand p-3 flex items-center justify-center hover:shadow-sm transition-shadow" title="MIATモンゴル航空">
-                    <img src="assets/images/miat-mongolian-airlines.png" alt="MIATモンゴル航空" class="max-h-9 max-w-full object-contain">
+                    <img loading="lazy" decoding="async" src="assets/images/miat-mongolian-airlines.png" alt="MIATモンゴル航空" class="max-h-9 max-w-full object-contain">
                 </div>
                 <div class="h-16 rounded-xl border border-gray-100 bg-sand p-3 flex items-center justify-center hover:shadow-sm transition-shadow" title="アエロモンゴリア航空">
-                    <img src="assets/images/aero-mongolia.png" alt="アエロモンゴリア航空" class="max-h-9 max-w-full object-contain">
+                    <img loading="lazy" decoding="async" src="assets/images/aero-mongolia.png" alt="アエロモンゴリア航空" class="max-h-9 max-w-full object-contain">
                 </div>
                 <div class="h-16 rounded-xl border border-gray-100 bg-sand p-3 flex items-center justify-center hover:shadow-sm transition-shadow" title="UNITED AIRLINES">
-                    <img src="assets/images/united-airlines.png" alt="UNITED AIRLINES" class="max-h-9 max-w-full object-contain">
+                    <img loading="lazy" decoding="async" src="assets/images/united-airlines.png" alt="UNITED AIRLINES" class="max-h-9 max-w-full object-contain">
                 </div>
                 <div class="h-16 rounded-xl border border-gray-100 bg-sand p-3 flex items-center justify-center hover:shadow-sm transition-shadow" title="フンヌエアー航空">
-                    <img src="assets/images/hunnu-air.png" alt="フンヌエアー航空" class="max-h-9 max-w-full object-contain">
+                    <img loading="lazy" decoding="async" src="assets/images/hunnu-air.png" alt="フンヌエアー航空" class="max-h-9 max-w-full object-contain">
                 </div>
                 <div class="h-16 rounded-xl border border-gray-100 bg-sand p-3 flex items-center justify-center hover:shadow-sm transition-shadow" title="Ulaanbaatar Railway">
-                    <img src="https://www.google.com/s2/favicons?domain=mtz.mn&amp;sz=128" alt="Ulaanbaatar Railway" class="h-9 w-9 object-contain">
+                    <img loading="lazy" decoding="async" src="https://www.google.com/s2/favicons?domain=mtz.mn&amp;sz=128" alt="Ulaanbaatar Railway" class="h-9 w-9 object-contain">
                 </div>
                 <div class="h-16 rounded-xl border border-gray-100 bg-sand p-3 flex items-center justify-center hover:shadow-sm transition-shadow" title="Chinggis Khaan International Airport">
-                    <img src="https://www.google.com/s2/favicons?domain=ulaanbaatar-airport.mn&amp;sz=128" alt="Chinggis Khaan International Airport" class="h-9 w-9 object-contain">
+                    <img loading="lazy" decoding="async" src="https://www.google.com/s2/favicons?domain=ulaanbaatar-airport.mn&amp;sz=128" alt="Chinggis Khaan International Airport" class="h-9 w-9 object-contain">
                 </div>
                 <div class="h-16 rounded-xl border border-gray-100 bg-sand p-3 flex items-center justify-center hover:shadow-sm transition-shadow" title="Mongolian Tourism Organization">
-                    <img src="https://www.selenatravel.com/assets/images/mto.png" alt="Mongolian Tourism Organization" class="max-h-9 max-w-full object-contain">
+                    <img loading="lazy" decoding="async" src="https://www.selenatravel.com/assets/images/mto.png" alt="Mongolian Tourism Organization" class="max-h-9 max-w-full object-contain">
                 </div>
                 <div class="h-16 rounded-xl border border-gray-100 bg-sand p-3 flex items-center justify-center hover:shadow-sm transition-shadow" title="Ulaanbaatar City">
-                    <img src="https://www.google.com/s2/favicons?domain=ulaanbaatar.mn&amp;sz=128" alt="Ulaanbaatar City" class="h-9 w-9 object-contain">
+                    <img loading="lazy" decoding="async" src="https://www.google.com/s2/favicons?domain=ulaanbaatar.mn&amp;sz=128" alt="Ulaanbaatar City" class="h-9 w-9 object-contain">
                 </div>
                 <div class="h-16 rounded-xl border border-gray-100 bg-sand p-3 flex items-center justify-center hover:shadow-sm transition-shadow" title="TOYOKO INN">
-                    <img src="https://reserve.toyoko-inn-bus.com/images/logo.png" alt="TOYOKO INN" class="max-h-9 max-w-full object-contain">
+                    <img loading="lazy" decoding="async" src="https://reserve.toyoko-inn-bus.com/images/logo.png" alt="TOYOKO INN" class="max-h-9 max-w-full object-contain">
                 </div>
                 <div class="h-16 rounded-xl border border-gray-100 bg-sand p-3 flex items-center justify-center hover:shadow-sm transition-shadow" title="Tuushin Hotel">
-                    <img src="https://www.google.com/s2/favicons?domain=bestwesternmongolia.mn&amp;sz=128" alt="Tuushin Hotel" class="h-9 w-9 object-contain">
+                    <img loading="lazy" decoding="async" src="https://www.google.com/s2/favicons?domain=bestwesternmongolia.mn&amp;sz=128" alt="Tuushin Hotel" class="h-9 w-9 object-contain">
                 </div>
                 <div class="h-16 rounded-xl border border-gray-100 bg-sand p-3 flex items-center justify-center hover:shadow-sm transition-shadow" title="FLOWER HOTEL">
-                    <img src="https://www.google.com/s2/favicons?domain=flower-hotel.mn&amp;sz=128" alt="FLOWER HOTEL" class="h-9 w-9 object-contain">
+                    <img loading="lazy" decoding="async" src="https://www.google.com/s2/favicons?domain=flower-hotel.mn&amp;sz=128" alt="FLOWER HOTEL" class="h-9 w-9 object-contain">
                 </div>
                 <div class="h-16 rounded-xl border border-gray-100 bg-sand p-3 flex items-center justify-center hover:shadow-sm transition-shadow" title="CORPORATE HOTEL &amp; CONVENTION CENTRE ULAANBAATAR">
-                    <img src="https://www.google.com/s2/favicons?domain=corporatehotel.mn&amp;sz=128" alt="CORPORATE HOTEL &amp; CONVENTION CENTRE ULAANBAATAR" class="h-9 w-9 object-contain">
+                    <img loading="lazy" decoding="async" src="https://www.google.com/s2/favicons?domain=corporatehotel.mn&amp;sz=128" alt="CORPORATE HOTEL &amp; CONVENTION CENTRE ULAANBAATAR" class="h-9 w-9 object-contain">
                 </div>
                 <div class="h-16 rounded-xl border border-gray-100 bg-sand p-3 flex items-center justify-center hover:shadow-sm transition-shadow" title="THE GRAND HILL HOTEL ULAANBAATAR">
-                    <img src="https://grandhillhotel.mn/contents/images/logo.png" alt="THE GRAND HILL HOTEL ULAANBAATAR" class="max-h-9 max-w-full object-contain">
+                    <img loading="lazy" decoding="async" src="https://grandhillhotel.mn/contents/images/logo.png" alt="THE GRAND HILL HOTEL ULAANBAATAR" class="max-h-9 max-w-full object-contain">
                 </div>
                 <div class="h-16 rounded-xl border border-gray-100 bg-sand p-3 flex items-center justify-center hover:shadow-sm transition-shadow" title="BAYANGOL HOTEL">
-                    <img src="https://www.google.com/s2/favicons?domain=bayangolhotel.mn&amp;sz=128" alt="BAYANGOL HOTEL" class="h-9 w-9 object-contain">
+                    <img loading="lazy" decoding="async" src="https://www.google.com/s2/favicons?domain=bayangolhotel.mn&amp;sz=128" alt="BAYANGOL HOTEL" class="h-9 w-9 object-contain">
                 </div>
                 <div class="h-16 rounded-xl border border-gray-100 bg-sand p-3 flex items-center justify-center hover:shadow-sm transition-shadow" title="Ulaanbaatar Hotel">
-                    <img src="https://www.google.com/s2/favicons?domain=ubhotel.mn&amp;sz=128" alt="Ulaanbaatar Hotel" class="h-9 w-9 object-contain">
+                    <img loading="lazy" decoding="async" src="https://www.google.com/s2/favicons?domain=ubhotel.mn&amp;sz=128" alt="Ulaanbaatar Hotel" class="h-9 w-9 object-contain">
                 </div>
                 <div class="h-16 rounded-xl border border-gray-100 bg-sand p-3 flex items-center justify-center hover:shadow-sm transition-shadow" title="BLUE SKY HOTEL TOWER ULAANBAATAR">
-                    <img src="https://www.google.com/s2/favicons?domain=bluesky.mn&amp;sz=128" alt="BLUE SKY HOTEL TOWER ULAANBAATAR" class="h-9 w-9 object-contain">
+                    <img loading="lazy" decoding="async" src="https://www.google.com/s2/favicons?domain=bluesky.mn&amp;sz=128" alt="BLUE SKY HOTEL TOWER ULAANBAATAR" class="h-9 w-9 object-contain">
                 </div>
                 <div class="h-16 rounded-xl border border-gray-100 bg-sand p-3 flex items-center justify-center hover:shadow-sm transition-shadow" title="NARANTUUL HOTEL">
-                    <img src="https://www.google.com/s2/favicons?domain=narantuulhotel.mn&amp;sz=128" alt="NARANTUUL HOTEL" class="h-9 w-9 object-contain">
+                    <img loading="lazy" decoding="async" src="https://www.google.com/s2/favicons?domain=narantuulhotel.mn&amp;sz=128" alt="NARANTUUL HOTEL" class="h-9 w-9 object-contain">
                 </div>
                 <div class="h-16 rounded-xl border border-gray-100 bg-sand p-3 flex items-center justify-center hover:shadow-sm transition-shadow" title="KEMPINSKI HOTEL ULAANBAATAR">
-                    <img src="https://www.google.com/s2/favicons?domain=kempinski.com&amp;sz=128" alt="KEMPINSKI HOTEL ULAANBAATAR" class="h-9 w-9 object-contain">
+                    <img loading="lazy" decoding="async" src="https://www.google.com/s2/favicons?domain=kempinski.com&amp;sz=128" alt="KEMPINSKI HOTEL ULAANBAATAR" class="h-9 w-9 object-contain">
                 </div>
                 <div class="h-16 rounded-xl border border-gray-100 bg-sand p-3 flex items-center justify-center hover:shadow-sm transition-shadow" title="RAMADA HOTEL ULAANBAATAR">
-                    <img src="https://www.google.com/s2/favicons?domain=wyndhamhotels.com&amp;sz=128" alt="RAMADA HOTEL ULAANBAATAR" class="h-9 w-9 object-contain">
+                    <img loading="lazy" decoding="async" src="https://www.google.com/s2/favicons?domain=wyndhamhotels.com&amp;sz=128" alt="RAMADA HOTEL ULAANBAATAR" class="h-9 w-9 object-contain">
                 </div>
                 <div class="h-16 rounded-xl border border-gray-100 bg-sand p-3 flex items-center justify-center hover:shadow-sm transition-shadow" title="TUMENKHAAN RESORT">
-                    <img src="https://www.google.com/s2/favicons?domain=tumenkhaan.mn&amp;sz=128" alt="TUMENKHAAN" class="h-9 w-9 object-contain">
+                    <img loading="lazy" decoding="async" src="https://www.google.com/s2/favicons?domain=tumenkhaan.mn&amp;sz=128" alt="TUMENKHAAN" class="h-9 w-9 object-contain">
                 </div>
                 <div class="h-16 rounded-xl border border-gray-100 bg-sand p-3 flex items-center justify-center hover:shadow-sm transition-shadow" title="ALTANTOUR LLC">
-                    <img src="https://tabi-choku.com/assets/upimg/account44/1/image_800x.jpg?t=1773277137" alt="ALTANTOUR LLC" class="max-h-9 max-w-full object-contain">
+                    <img loading="lazy" decoding="async" src="https://tabi-choku.com/assets/upimg/account44/1/image_800x.jpg?t=1773277137" alt="ALTANTOUR LLC" class="max-h-9 max-w-full object-contain">
                 </div>
                 </div>
             </div>
@@ -1212,12 +1278,13 @@
     </section>
 
     <!-- Footer -->
+    </main>
     <footer class="bg-brand-dark text-gray-400 text-xs py-12 border-t border-brand-900">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
             <div class="flex flex-col md:flex-row justify-between items-center gap-6">
                 
                 <div class="flex items-center gap-3">
-                    <img src="assets/images/nature-tours-logo.png" alt="Nature Tours ロゴ" class="h-14 w-24 object-contain" width="1699" height="926">
+                    <img loading="lazy" decoding="async" src="assets/images/logo.webp" alt="Nature Tours ロゴ" class="h-14 w-24 object-contain" width="336" height="183">
                     <div>
                         <div class="font-serif font-bold text-lg text-white mb-1">株式会社ネイチャーツアーズ</div>
                         <div class="text-[10px] text-gold-400 uppercase">NATURE TOURS Co., Ltd</div>
@@ -1267,7 +1334,7 @@
             </div>
             <h3 class="font-serif text-xl font-bold text-gray-900 mb-2">スタッフへLINE直接連絡</h3>
             <p class="text-xs text-gray-600 mb-4">下記のQRコードをLINEアプリで読み取って、スタッフへ直接ご連絡いただけます。</p>
-            <img src="assets/images/line-qr-code.jpg" alt="スタッフへLINE直接連絡するためのQRコード" class="mx-auto mb-6 h-56 w-56 rounded-xl border border-gray-100 object-contain">
+            <img loading="lazy" decoding="async" src="assets/images/line-qr-code.jpg" alt="スタッフへLINE直接連絡するためのQRコード" class="mx-auto mb-6 h-56 w-56 rounded-xl border border-gray-100 object-contain">
             <button onclick="closeLineModal()" class="bg-emerald-600 text-white px-6 py-2.5 rounded-xl font-bold text-xs shadow hover:bg-emerald-700">OK</button>
         </div>
     </div>
@@ -1327,7 +1394,7 @@
             { label: 'BtoB Hotel Booking', title: 'ウランバートル市内ホテル予約', description: 'ビジネス〜5つ星高級ホテル、地方都市ホテル手配', icon: 'fa-hotel' },
             { label: 'Air Ticket Booking', title: 'モンゴル関連 航空券手配事業', description: 'MIAT, Aero Mongolia, United Airlines, Hunnu Air等', icon: 'fa-plane-departure' },
             { label: 'Mongolian Rail Ticket Booking', title: 'モンゴル国営鉄道・シベリア鉄道手配', description: '国際・国内鉄道切符手配、ホテル等へのデリバリー対応', icon: 'fa-train' },
-            { label: 'Rent Car Service', title: 'モンゴル専用車・バス手配事業', description: '45人乗り大型〜Haice、4WDジープ・セダンまで完備', icon: 'fa-van-shuttle' },
+            { label: 'Rent Car Service', title: 'モンゴル専用車・バス手配事業', description: '45人乗り大型〜ハイエース、4WDジープ・セダンまで完備', icon: 'fa-van-shuttle' },
             { label: 'モンゴル専門 BtoB ランドオペレーター', title: 'モンゴル手配を確かな経験と現地ネットワークで高品質にサポート!', description: '企画から予約、現地手配・緊急対応まで安心してお任せください。', icon: 'fa-shield-halved' }
         ];
         let activeHeroSlide = 0;
@@ -1339,7 +1406,7 @@
             heroSlides.forEach((slide, slideIndex) => slide.classList.toggle('is-active', slideIndex === activeHeroSlide));
             heroDots.forEach((dot, dotIndex) => dot.setAttribute('aria-current', String(dotIndex === activeHeroSlide)));
             heroLabel.textContent = content.label;
-            heroTitle.innerHTML = content.title;
+            heroTitle.textContent = content.title;
             heroTitle.classList.toggle('hero-title-compact', activeHeroSlide === 4);
             heroDescription.textContent = content.description;
             heroIcon.className = `fa-solid ${content.icon}`;
@@ -1348,6 +1415,7 @@
 
         function restartHeroTimer() {
             window.clearInterval(heroTimer);
+            if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
             heroTimer = window.setInterval(() => showHeroSlide(activeHeroSlide + 1), 6000);
         }
 

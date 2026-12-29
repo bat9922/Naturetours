@@ -1,0 +1,6 @@
+exclude:
+  - godaddy-deploy.zip
+  - naturetours-public.zip
+  - assets/images/jamotours.code-workspace
+  - README.md
+  - _tools
