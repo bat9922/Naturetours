@@ -31,7 +31,7 @@ for (const file of readdirSync('.').filter(f => f.endsWith('.html'))) {
     }
     if (/<meta name="robots" content="[^"]*noindex/i.test(html)) continue;
     assert.equal(canonical, url, file);
-    const heading = one(/<h1\b[^>]*>(.*?)<\/h1>/gs);
+    const heading = one(/<h1\b[^>]*>(.*?)<\/h1>/gs).replace(/<span class="guide-phrase">|<\/span>/g, '');
     const title = one(/<title>([^<]+)<\/title>/g);
     const desc = one(/<meta name="description" content="([^"]+)"/g);
     assert(heading && title && desc && !titles.has(title) && !descriptions.has(desc), file);

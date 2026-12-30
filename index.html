@@ -281,15 +281,16 @@
         }
     </style>
     <noscript><style>.tab-content.hidden {display:block;margin-top:2rem} .tab-btn {display:none}</style></noscript>
+    <link rel="stylesheet" href="assets/responsive.css">
 </head>
 <body class="font-sans text-gray-800 bg-sand leading-relaxed antialiased selection:bg-gold-500 selection:text-white">
 
     <!-- Top Announcement Bar -->
-    <div class="text-gold-400 text-xs sm:text-sm py-2 px-4 bg-brand-900 border-b border-gold-600/30">
+    <div class="announcement text-gold-400 text-xs sm:text-sm py-2 px-4 bg-brand-900 border-b border-gold-600/30">
         <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
             <div class="flex items-center gap-2 text-center sm:text-left">
                 <span class="shrink-0 bg-gold-600 text-white text-xs px-2 py-0.5 rounded font-bold">最新情報</span>
-                <span class="text-gray-200">【貴社だけのモンゴルツアー企画をサポート】2027年度のツアー企画受付中</span>
+                <span class="text-gray-200"><span class="announcement-detail">【貴社だけのモンゴルツアー企画をサポート】</span>2027年度のツアー企画受付中</span>
             </div>
             <div class="flex items-center gap-4 text-xs">
                 <a href="tel:07091819922" class="hover:text-white transition-colors flex items-center gap-1 font-semibold">
@@ -302,12 +303,12 @@
     </div>
 
     <!-- Header / Navigation -->
-    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-sm transition-all duration-300 border-b border-gray-100">
+    <header class="site-header sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-sm transition-all duration-300 border-b border-gray-100">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-20">
                 
                 <!-- Logo -->
-                <a href="./" class="flex items-center gap-3 group">
+                <a href="./" class="site-brand flex items-center gap-3 group">
                     <div class="w-16 h-14 sm:w-28 sm:h-16 flex items-center justify-center overflow-hidden group-hover:scale-105 transition-transform duration-300">
                         <img src="assets/images/logo.webp" alt="Nature Tours ロゴ" class="h-full w-full object-contain" width="336" height="183">
                     </div>
@@ -335,16 +336,17 @@
                 </div>
 
                 <!-- Mobile Menu Button -->
-                <div class="lg:hidden flex items-center">
-                    <button id="mobile-menu-btn" class="p-2 rounded-md text-brand-900 hover:bg-gray-100 focus:outline-none" aria-label="Toggle Navigation">
-                        <i class="fa-solid fa-bars text-2xl"></i>
+                <div class="mobile-controls lg:hidden flex items-center">
+                    <a href="tel:07091819922" class="phone-link" aria-label="電話で相談する 070-9181-9922"><i class="fa-solid fa-phone" aria-hidden="true"></i></a>
+                    <button id="mobile-menu-btn" class="p-2 rounded-md text-brand-900 hover:bg-gray-100 focus:outline-none" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="mobile-menu">
+                        <span class="menu-lines" aria-hidden="true"></span>
                     </button>
                 </div>
             </div>
         </div>
 
         <!-- Mobile Navigation Menu -->
-        <div id="mobile-menu" class="hidden lg:hidden bg-white border-b border-gray-200 px-4 pt-2 pb-6 space-y-3 shadow-lg">
+        <div role="navigation" aria-label="モバイルメニュー" id="mobile-menu" class="hidden lg:hidden bg-white border-b border-gray-200 px-4 pt-2 pb-6 space-y-3 shadow-lg">
             <a href="#home" class="mobile-nav-link block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-brand-50 hover:text-brand-900">ホーム</a>
             <a href="#strengths" class="mobile-nav-link block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-brand-50 hover:text-brand-900">弊社の強み</a>
             <a href="#services" class="mobile-nav-link block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-brand-50 hover:text-brand-900">事業内容</a>
@@ -366,20 +368,20 @@
             <img class="hero-slide w-full h-full object-cover" src="assets/images/car-mongolia-hero-1600.webp" srcset="assets/images/car-mongolia-hero-800.webp 800w, assets/images/car-mongolia-hero-1600.webp 1600w" sizes="100vw" alt="" fetchpriority="low" decoding="async">
             <img class="hero-slide w-full h-full object-contain" src="assets/images/mongolian-star-1600.webp" srcset="assets/images/mongolian-star-800.webp 800w, assets/images/mongolian-star-1600.webp 1600w" sizes="100vw" alt="" fetchpriority="low" decoding="async">
         </div>
-        <div class="absolute inset-0 bg-gradient-to-r from-black/60 via-black/25 to-transparent pointer-events-none"></div>
+        <div class="hero-shade absolute inset-0 bg-gradient-to-r from-black/60 via-black/25 to-transparent pointer-events-none"></div>
         <div class="absolute inset-0 pattern-overlay opacity-30 pointer-events-none"></div>
         
         <div class="max-w-7xl mx-auto w-full relative z-10">
             <div class="max-w-7xl">
                 <!-- Subtitle Badge -->
-                <div class="inline-flex items-center gap-2 bg-gold-600/30 backdrop-blur-md border border-gold-500/50 px-4 py-1.5 rounded-full text-gold-400 font-medium text-sm mb-6">
+                <div class="hero-kicker inline-flex items-center gap-2 bg-gold-600/30 backdrop-blur-md border border-gold-500/50 px-4 py-1.5 rounded-full text-gold-400 font-medium text-sm mb-6">
                     <i id="hero-icon" class="fa-solid fa-hotel"></i> <span id="hero-label">BtoB Hotel Booking</span>
                 </div>
                 
                 <!-- Main Catchphrase -->
                 <h1 class="font-bold text-base sm:text-xl mb-3">旅行会社向け モンゴル専門ランドオペレーター</h1>
                 <p id="hero-title" class="font-serif text-3xl sm:text-4xl md:text-5xl font-bold leading-tight mb-6 tracking-normal">
-                    ウランバートル市内ホテル予約
+                    ウランバートル<span class="hero-line">市内ホテル予約</span>
                 </p>
                 
                 <!-- Subhead -->
@@ -388,7 +390,7 @@
                 </p>
 
                 <!-- Hero CTA Buttons -->
-                <div class="flex flex-wrap gap-4">
+                <div class="hero-actions flex flex-wrap gap-4">
                     <a href="#contact" class="bg-gold-500 hover:bg-gold-600 text-brand-dark font-bold px-8 py-4 rounded-xl shadow-lg transition-all duration-300 flex items-center gap-2 text-base">
                         お見積り・企画のご相談 <i class="fa-solid fa-arrow-right"></i>
                     </a>
@@ -399,15 +401,15 @@
             </div>
         </div>
 
-        <div class="absolute bottom-14 left-4 right-4 sm:left-6 sm:right-6 lg:left-8 lg:right-8 z-20">
+        <div class="hero-pagination absolute bottom-14 left-4 right-4 sm:left-6 sm:right-6 lg:left-8 lg:right-8 z-20">
             <div class="max-w-7xl mx-auto flex items-center justify-between gap-4">
                 <p id="hero-count" class="text-xs font-semibold tracking-[0.2em] text-white/80">01 / 05</p>
-                <div class="flex items-center gap-2" role="tablist" aria-label="Hero services">
-                    <button type="button" class="hero-dot h-1.5 w-6 rounded-full bg-white/50 transition-all" aria-label="BtoB Hotel Booking" aria-current="true" data-hero-slide="0"></button>
-                    <button type="button" class="hero-dot h-1.5 w-6 rounded-full bg-white/50 transition-all" aria-label="Air Ticket Booking" aria-current="false" data-hero-slide="1"></button>
-                    <button type="button" class="hero-dot h-1.5 w-6 rounded-full bg-white/50 transition-all" aria-label="Mongolian Rail Ticket Booking" aria-current="false" data-hero-slide="2"></button>
-                    <button type="button" class="hero-dot h-1.5 w-6 rounded-full bg-white/50 transition-all" aria-label="Rent Car Service" aria-current="false" data-hero-slide="3"></button>
-                    <button type="button" class="hero-dot h-1.5 w-6 rounded-full bg-white/50 transition-all" aria-label="NATURE TOURS" aria-current="false" data-hero-slide="4"></button>
+                <div class="flex items-center gap-2" role="group" aria-label="サービスのスライドを選ぶ">
+                    <button type="button" class="hero-dot h-1.5 w-6 rounded-full bg-white/50 transition-all" aria-label="ホテル予約" aria-current="true" data-hero-slide="0"></button>
+                    <button type="button" class="hero-dot h-1.5 w-6 rounded-full bg-white/50 transition-all" aria-label="航空券手配" aria-current="false" data-hero-slide="1"></button>
+                    <button type="button" class="hero-dot h-1.5 w-6 rounded-full bg-white/50 transition-all" aria-label="鉄道手配" aria-current="false" data-hero-slide="2"></button>
+                    <button type="button" class="hero-dot h-1.5 w-6 rounded-full bg-white/50 transition-all" aria-label="専用車・バス手配" aria-current="false" data-hero-slide="3"></button>
+                    <button type="button" class="hero-dot h-1.5 w-6 rounded-full bg-white/50 transition-all" aria-label="ネイチャーツアーズ" aria-current="false" data-hero-slide="4"></button>
                 </div>
             </div>
         </div>
@@ -417,7 +419,7 @@
     </section>
 
     <!-- Core 6 Service Highlights Bar -->
-    <section class="py-12 bg-white border-b border-gray-200">
+    <section class="service-overview py-12 bg-white border-b border-gray-200">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-8">
                 <span class="text-xs font-bold uppercase tracking-widest text-gold-600">Core Services</span>
@@ -471,7 +473,7 @@
                     </div>
                     <div>
                         <span class="text-[11px] font-semibold text-gold-700 block uppercase">Mongolian Rail Ticket Booking</span>
-                        <h3 class="font-bold text-gray-900 text-base">モンゴル国営鉄道・シベリア鉄道手配</h3>
+                        <h3 class="font-bold text-gray-900 text-base">モンゴル国営鉄道・<wbr>シベリア鉄道手配</h3>
                         <p class="text-xs text-gray-600 mt-1">鉄道切符手配、ホテルへのデリバリー対応</p>
                     </div>
                 </a>
@@ -526,7 +528,7 @@
                             <span class="text-xs font-bold text-gold-600 uppercase tracking-wider">Strength 01</span>
                             <h3 class="font-serif text-xl font-bold text-gray-900 mt-1">モンゴル全土のネットワークと<br>経験豊富なスタッフ</h3>
                             <div class="mt-auto pt-4 border-t border-gray-100 text-xs font-semibold text-brand-900 flex items-center justify-between">
-                                <span>クリックして詳細を見る</span>
+                                <span>詳細を見る</span>
                                 <i class="fa-solid fa-arrow-rotate-right text-gold-600"></i>
                             </div>
                         </div>
@@ -555,7 +557,7 @@
                             <span class="text-xs font-bold text-gold-600 uppercase tracking-wider">Strength 02</span>
                             <h3 class="font-serif text-xl font-bold text-gray-900 mt-1">モンゴル特化BtoB専門の<br>ワンストップ・ソリューション</h3>
                             <div class="mt-auto pt-4 border-t border-gray-100 text-xs font-semibold text-brand-900 flex items-center justify-between">
-                                <span>クリックして詳細を見る</span>
+                                <span>詳細を見る</span>
                                 <i class="fa-solid fa-arrow-rotate-right text-gold-600"></i>
                             </div>
                         </div>
@@ -584,7 +586,7 @@
                             <span class="text-xs font-bold text-gold-600 uppercase tracking-wider">Strength 03</span>
                             <h3 class="font-serif text-xl font-bold text-gray-900 mt-1">お問合せからご帰国まで<br>安心のトータルサポート</h3>
                             <div class="mt-auto pt-4 border-t border-gray-100 text-xs font-semibold text-brand-900 flex items-center justify-between">
-                                <span>クリックして詳細を見る</span>
+                                <span>詳細を見る</span>
                                 <i class="fa-solid fa-arrow-rotate-right text-gold-600"></i>
                             </div>
                         </div>
@@ -611,31 +613,31 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-3xl mx-auto mb-12">
                 <span class="text-gold-600 font-bold text-xs uppercase tracking-widest">Our Business Details</span>
-                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brand-900 mt-2">モンゴルの現地手配・航空券・宿泊予約</h2>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brand-900 mt-2">モンゴルの現地手配<span class="heading-part"><span class="heading-separator">・</span>航空券・宿泊予約</span></h2>
                 <p class="text-gray-600 mt-3 text-sm sm:text-base">
-                    各項目を選ぶと手配内容をご覧いただけます。<a class="underline text-brand-900" href="#guides">行程例・見積もり依頼の書き方</a>
+                    項目を選ぶと手配内容をご覧いただけます。<a class="underline text-brand-900" href="#guides">行程例・見積もり依頼の書き方</a>
                 </p>
             </div>
 
             <!-- Service Navigation Tabs -->
             <div class="flex flex-wrap justify-center gap-2 mb-10 border-b border-gray-200 pb-4" id="service-tabs">
-                <button onclick="switchTab('tab-1')" class="tab-btn active px-4 py-3 rounded-lg text-sm font-medium border border-gray-200 hover:border-gold-500 transition-all">
-                    <i class="fa-solid fa-earth-asia mr-1.5"></i> 地上手配 & 訪日手配
+                <button onclick="switchTab('tab-1')" class="tab-btn active px-4 py-3 rounded-lg text-sm font-medium border border-gray-200 hover:border-gold-500 transition-all" aria-pressed="true">
+                    <i class="fa-solid fa-earth-asia mr-1.5"></i> <span class="tab-long">地上手配 & 訪日手配</span><span class="tab-short">地上・訪日手配</span>
                 </button>
-                <button onclick="switchTab('tab-2')" class="tab-btn px-4 py-3 rounded-lg text-sm font-medium border border-gray-200 hover:border-gold-500 transition-all text-gray-600">
-                    <i class="fa-solid fa-plane mr-1.5"></i> 航空券手配
+                <button onclick="switchTab('tab-2')" class="tab-btn px-4 py-3 rounded-lg text-sm font-medium border border-gray-200 hover:border-gold-500 transition-all text-gray-600" aria-pressed="false">
+                    <i class="fa-solid fa-plane mr-1.5"></i> <span class="tab-long">航空券手配</span><span class="tab-short">航空券</span>
                 </button>
-                <button onclick="switchTab('tab-3')" class="tab-btn px-4 py-3 rounded-lg text-sm font-medium border border-gray-200 hover:border-gold-500 transition-all text-gray-600">
-                    <i class="fa-solid fa-hotel mr-1.5"></i> ホテル＆ゲルキャンプ手配
+                <button onclick="switchTab('tab-3')" class="tab-btn px-4 py-3 rounded-lg text-sm font-medium border border-gray-200 hover:border-gold-500 transition-all text-gray-600" aria-pressed="false">
+                    <i class="fa-solid fa-hotel mr-1.5"></i> <span class="tab-long">ホテル＆ゲルキャンプ手配</span><span class="tab-short">ホテル・ゲル</span>
                 </button>
-                <button onclick="switchTab('tab-5')" class="tab-btn px-4 py-3 rounded-lg text-sm font-medium border border-gray-200 hover:border-gold-500 transition-all text-gray-600">
-                    <i class="fa-solid fa-train-subway mr-1.5"></i> シベリア鉄道切符手配
+                <button onclick="switchTab('tab-5')" class="tab-btn px-4 py-3 rounded-lg text-sm font-medium border border-gray-200 hover:border-gold-500 transition-all text-gray-600" aria-pressed="false">
+                    <i class="fa-solid fa-train-subway mr-1.5"></i> <span class="tab-long">シベリア鉄道切符手配</span><span class="tab-short">鉄道切符</span>
                 </button>
-                <button onclick="switchTab('tab-6')" class="tab-btn px-4 py-3 rounded-lg text-sm font-medium border border-gray-200 hover:border-gold-500 transition-all text-gray-600">
-                    <i class="fa-solid fa-bus mr-1.5"></i> バス・専用車手配
+                <button onclick="switchTab('tab-6')" class="tab-btn px-4 py-3 rounded-lg text-sm font-medium border border-gray-200 hover:border-gold-500 transition-all text-gray-600" aria-pressed="false">
+                    <i class="fa-solid fa-bus mr-1.5"></i> <span class="tab-long">バス・専用車手配</span><span class="tab-short">バス・専用車</span>
                 </button>
-                <button onclick="switchTab('tab-7')" class="tab-btn px-4 py-3 rounded-lg text-sm font-medium border border-gray-200 hover:border-gold-500 transition-all text-gray-600">
-                    <i class="fa-solid fa-building-flag mr-1.5"></i> DMC・政府関連事業
+                <button onclick="switchTab('tab-7')" class="tab-btn px-4 py-3 rounded-lg text-sm font-medium border border-gray-200 hover:border-gold-500 transition-all text-gray-600" aria-pressed="false">
+                    <i class="fa-solid fa-building-flag mr-1.5"></i> <span class="tab-long">DMC・政府関連事業</span><span class="tab-short">DMC・政府関連</span>
                 </button>
             </div>
 
@@ -647,7 +649,7 @@
                     <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
                         <div class="lg:col-span-12">
                             <span class="inline-block bg-brand-900 text-gold-400 text-xs px-3 py-1 rounded-full font-bold mb-3">地上手配エキスパート</span>
-                            <h3 class="font-serif text-2xl font-bold text-brand-900 mb-4">モンゴル地上手配（ランドオペレーター）& モンゴルからの訪日手配業務</h3>
+                            <h3 class="font-serif text-2xl font-bold text-brand-900 mb-4">モンゴル地上手配<span class="heading-part">（ランドオペレーター）</span><span class="heading-part">＆ モンゴルからの訪日手配</span></h3>
                             <p class="mb-4 text-sm"><a class="underline text-brand-900" href="mongolia-tour-planning.html">団体旅行の行程例と見積もり依頼の書き方</a></p>
                             <p class="text-gray-700 text-sm leading-relaxed mb-6">
                                 旅行業界のBtoB分野で常に旅行会社様に寄り添い、<span class="bg-gold-400/20 text-brand-900 px-1.5 py-0.5 rounded font-medium">「モンゴルのことならネイチャーツアーズに任せよう」</span>と言われる信頼性の高い企業を目指しております。旅行会社様からの<span class="bg-gold-400/20 text-brand-900 px-1.5 py-0.5 rounded font-medium">「こんなツアーありますか」「これは可能ですか」</span>等のご質問に応え、旅行プロの期待を超える商品提供と事業拡大をサポートします。
@@ -955,47 +957,47 @@
 
     <section id="guides" class="py-16 bg-sand">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 class="text-center font-serif font-bold text-brand-900 text-2xl sm:text-3xl mb-8">旅行会社様向け モンゴル手配ガイド</h2>
+            <h2 class="text-center font-serif font-bold text-brand-900 text-2xl sm:text-3xl mb-8">旅行会社様向け <span class="heading-part">モンゴル手配ガイド</span></h2>
             <div class="grid md:grid-cols-3 gap-6">
                 <a href="mongolia-tour-planning.html" class="group bg-white rounded-2xl overflow-hidden border border-gray-200 hover:shadow-md transition-shadow">
                     <img loading="lazy" decoding="async" src="assets/images/ulaanbaatar-airport-800.webp" alt="ウランバートルの空港" class="w-full h-44 object-cover">
                     <div class="p-6">
-                        <h3 class="font-serif text-xl font-bold text-brand-900 group-hover:underline">モンゴル団体旅行の企画と現地手配</h3>
+                        <h3 class="font-serif text-xl font-bold text-brand-900 group-hover:underline"><span class="guide-phrase">モンゴル団体旅行の</span><span class="guide-phrase">企画と現地手配</span></h3>
                         <p class="text-sm text-gray-600 leading-relaxed mt-3">ウランバートルとテレルジを巡る3泊4日の行程例と、日本語ガイドの依頼方法。</p>
                     </div>
                 </a>
                 <a href="ulaanbaatar-hotel-ger-camp.html" class="group bg-white rounded-2xl overflow-hidden border border-gray-200 hover:shadow-md transition-shadow">
                     <img loading="lazy" decoding="async" src="assets/images/mongolian-star-800.webp" alt="モンゴルの夜空に広がる星" class="w-full h-44 object-cover">
                     <div class="p-6">
-                        <h3 class="font-serif text-xl font-bold text-brand-900 group-hover:underline">ウランバートルのホテルとテレルジのゲルキャンプ予約</h3>
+                        <h3 class="font-serif text-xl font-bold text-brand-900 group-hover:underline"><span class="guide-phrase">ウランバートルの</span><span class="guide-phrase">ホテルとテレルジの</span><span class="guide-phrase">ゲルキャンプ予約</span></h3>
                         <p class="text-sm text-gray-600 leading-relaxed mt-3">市内と草原で泊まり分けるときの部屋割り、設備、食事の確認項目。</p>
                     </div>
                 </a>
                 <a href="mongolia-private-car-bus.html" class="group bg-white rounded-2xl overflow-hidden border border-gray-200 hover:shadow-md transition-shadow">
                     <img loading="lazy" decoding="async" src="assets/images/car-mongolia-hero-800.webp" alt="モンゴルでの専用車による移動" class="w-full h-44 object-cover">
                     <div class="p-6">
-                        <h3 class="font-serif text-xl font-bold text-brand-900 group-hover:underline">モンゴルの空港送迎・専用車・貸切バス手配</h3>
+                        <h3 class="font-serif text-xl font-bold text-brand-900 group-hover:underline"><span class="guide-phrase">モンゴルの空港送迎・</span><span class="guide-phrase">専用車・貸切バス手配</span></h3>
                         <p class="text-sm text-gray-600 leading-relaxed mt-3">乗車人数とスーツケースの数から、空港送迎や郊外観光の車両を選ぶ方法。</p>
                     </div>
                 </a>
                 <a href="mongolia-group-flights.html" class="group bg-white rounded-2xl overflow-hidden border border-gray-200 hover:shadow-md transition-shadow">
                     <img loading="lazy" decoding="async" src="assets/images/ulaanbaatar-airport-800.webp" alt="ウランバートルの空港" class="w-full h-44 object-cover">
                     <div class="p-6">
-                        <h3 class="font-serif text-xl font-bold text-brand-900 group-hover:underline">モンゴル団体航空券の手配と見積もり</h3>
+                        <h3 class="font-serif text-xl font-bold text-brand-900 group-hover:underline"><span class="guide-phrase">モンゴル団体航空券の</span><span class="guide-phrase">手配と見積もり</span></h3>
                         <p class="text-sm text-gray-600 leading-relaxed mt-3">出発地が異なる団体の便の選び方と、発券前に確認する条件。</p>
                     </div>
                 </a>
                 <a href="mongolia-railway-tickets.html" class="group bg-white rounded-2xl overflow-hidden border border-gray-200 hover:shadow-md transition-shadow">
                     <img loading="lazy" decoding="async" src="assets/images/mongolian-railway-800.webp" alt="モンゴルの鉄道と列車" class="w-full h-44 object-cover">
                     <div class="p-6">
-                        <h3 class="font-serif text-xl font-bold text-brand-900 group-hover:underline">モンゴル鉄道の切符手配と寝台列車の旅</h3>
+                        <h3 class="font-serif text-xl font-bold text-brand-900 group-hover:underline"><span class="guide-phrase">モンゴル鉄道の切符手配と</span><span class="guide-phrase">寝台列車の旅</span></h3>
                         <p class="text-sm text-gray-600 leading-relaxed mt-3">寝台の希望、日付をまたぐ行程、駅送迎を一緒に相談する方法。</p>
                     </div>
                 </a>
                 <a href="mongolia-japanese-guide.html" class="group bg-white rounded-2xl overflow-hidden border border-gray-200 hover:shadow-md transition-shadow">
                     <img loading="lazy" decoding="async" src="assets/images/ulaanbaatar-city-800.webp" alt="企業視察や市内観光の拠点となるウランバートルの街並み" class="w-full h-44 object-cover">
                     <div class="p-6">
-                        <h3 class="font-serif text-xl font-bold text-brand-900 group-hover:underline">モンゴルの日本語ガイド・視察通訳の手配</h3>
+                        <h3 class="font-serif text-xl font-bold text-brand-900 group-hover:underline"><span class="guide-phrase">モンゴルの日本語ガイド・</span><span class="guide-phrase">視察通訳の手配</span></h3>
                         <p class="text-sm text-gray-600 leading-relaxed mt-3">観光案内、企業訪問の通訳、自然観察で必要な情報の違い。</p>
                     </div>
                 </a>
@@ -1082,7 +1084,7 @@
     <section id="message" class="py-20 bg-sand border-b border-gray-200">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start mb-20">
+            <div class="company-layout grid grid-cols-1 lg:grid-cols-12 gap-12 items-start mb-20">
                 <!-- Message -->
                 <div class="lg:col-span-7 bg-white p-8 sm:p-10 rounded-3xl shadow-sm border border-gray-200">
                     <span class="text-gold-600 font-bold text-xs uppercase tracking-widest block mb-1">Top Message</span>
@@ -1155,7 +1157,7 @@
                         </div>
                         <div class="py-3 grid grid-cols-3 gap-2">
                             <span class="font-bold text-gray-500">連絡先</span>
-                            <span class="col-span-2 text-gray-800">TEL: 070-9181-9922</span>
+                            <span class="col-span-2 text-gray-800"><a href="tel:07091819922">TEL: 070-9181-9922</a></span>
                         </div>
                         <div class="py-3 grid grid-cols-3 gap-2">
                             <span class="font-bold text-gray-500">営業時間</span>
@@ -1187,7 +1189,7 @@
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
                 
                 <!-- Direct Contact Options -->
-                <div class="lg:col-span-4 space-y-6">
+                <div class="contact-options lg:col-span-4 space-y-6">
                     <div class="bg-white p-6 rounded-2xl border border-gray-200 shadow-sm flex items-start gap-4">
                         <div class="w-12 h-12 bg-brand-900 text-gold-400 rounded-xl flex items-center justify-center text-xl shrink-0">
                             <i class="fa-solid fa-phone"></i>
@@ -1205,7 +1207,7 @@
                         </div>
                         <div>
                             <div class="text-xs text-gray-500 font-bold">メールでのお問い合わせ</div>
-                            <span class="text-sm font-bold text-brand-900">フォームより24時間受付</span>
+                            <a href="#inquiryForm" class="text-sm font-bold text-brand-900 underline">フォームより24時間受付</a>
                             <p class="text-[11px] text-gray-500 mt-1">原則1営業日以内にご返信いたします。</p>
                         </div>
                     </div>
@@ -1225,7 +1227,7 @@
                 </div>
 
                 <!-- Interactive B2B Form -->
-                <div class="lg:col-span-8 bg-white p-8 sm:p-10 rounded-3xl shadow-sm border border-gray-200">
+                <div class="form-panel lg:col-span-8 bg-white p-8 sm:p-10 rounded-3xl shadow-sm border border-gray-200">
                     <form id="inquiryForm" action="https://api.web3forms.com/submit" method="POST" onsubmit="handleFormSubmit(event)" class="space-y-6">
                         <input type="hidden" name="access_key" value="88d700e1-8ea9-4bcf-b77b-112620e90e03">
                         <input type="hidden" name="subject" value="Nature Tours ウェブサイトからのお問い合わせ">
@@ -1233,31 +1235,31 @@
                         
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
                             <div>
-                                <label class="block text-xs font-bold text-gray-700 mb-2">貴社名・団体名 <span class="text-red-500">*</span></label>
-                                <input type="text" name="company" required placeholder="例：〇〇トラベル株式会社" class="w-full px-4 py-3 rounded-xl border border-gray-300 text-sm focus:ring-2 focus:ring-brand-900 focus:outline-none">
+                                <label for="inquiry-company" class="block text-xs font-bold text-gray-700 mb-2">貴社名・団体名 <span class="text-red-500">*</span></label>
+                                <input type="text" name="company" id="inquiry-company" autocomplete="organization" required placeholder="例：〇〇トラベル株式会社" class="w-full px-4 py-3 rounded-xl border border-gray-300 text-sm focus:ring-2 focus:ring-brand-900 focus:outline-none">
                             </div>
 
                             <div>
-                                <label class="block text-xs font-bold text-gray-700 mb-2">ご担当者名 <span class="text-red-500">*</span></label>
-                                <input type="text" name="name" required placeholder="例：山田 太郎" class="w-full px-4 py-3 rounded-xl border border-gray-300 text-sm focus:ring-2 focus:ring-brand-900 focus:outline-none">
+                                <label for="inquiry-name" class="block text-xs font-bold text-gray-700 mb-2">ご担当者名 <span class="text-red-500">*</span></label>
+                                <input type="text" name="name" id="inquiry-name" autocomplete="name" required placeholder="例：山田 太郎" class="w-full px-4 py-3 rounded-xl border border-gray-300 text-sm focus:ring-2 focus:ring-brand-900 focus:outline-none">
                             </div>
                         </div>
 
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
                             <div>
-                                <label class="block text-xs font-bold text-gray-700 mb-2">メールアドレス <span class="text-red-500">*</span></label>
-                                <input type="email" name="email" required placeholder="example@domain.jp" class="w-full px-4 py-3 rounded-xl border border-gray-300 text-sm focus:ring-2 focus:ring-brand-900 focus:outline-none">
+                                <label for="inquiry-email" class="block text-xs font-bold text-gray-700 mb-2">メールアドレス <span class="text-red-500">*</span></label>
+                                <input type="email" name="email" id="inquiry-email" autocomplete="email" required placeholder="example@domain.jp" class="w-full px-4 py-3 rounded-xl border border-gray-300 text-sm focus:ring-2 focus:ring-brand-900 focus:outline-none">
                             </div>
 
                             <div>
-                                <label class="block text-xs font-bold text-gray-700 mb-2">電話番号 <span class="text-red-500">*</span></label>
-                                <input type="tel" name="phone" required placeholder="03-0000-0000" class="w-full px-4 py-3 rounded-xl border border-gray-300 text-sm focus:ring-2 focus:ring-brand-900 focus:outline-none">
+                                <label for="inquiry-phone" class="block text-xs font-bold text-gray-700 mb-2">電話番号 <span class="text-red-500">*</span></label>
+                                <input type="tel" name="phone" id="inquiry-phone" autocomplete="tel" required placeholder="03-0000-0000" class="w-full px-4 py-3 rounded-xl border border-gray-300 text-sm focus:ring-2 focus:ring-brand-900 focus:outline-none">
                             </div>
                         </div>
 
                         <div>
-                            <label class="block text-xs font-bold text-gray-700 mb-2">お問い合わせ項目 <span class="text-red-500">*</span></label>
-                            <select name="inquiry_type" required class="w-full px-4 py-3 rounded-xl border border-gray-300 text-sm focus:ring-2 focus:ring-brand-900 focus:outline-none bg-white">
+                            <label for="inquiry-type" class="block text-xs font-bold text-gray-700 mb-2">お問い合わせ項目 <span class="text-red-500">*</span></label>
+                            <select name="inquiry_type" id="inquiry-type" required class="w-full px-4 py-3 rounded-xl border border-gray-300 text-sm focus:ring-2 focus:ring-brand-900 focus:outline-none bg-white">
                                 <option value="">選択してください</option>
                                 <option value="地上手配・ツアー企画">モンゴル地上手配・ツアー企画のご相談</option>
                                 <option value="航空券手配">航空券手配（FIT/グループ）</option>
@@ -1270,8 +1272,8 @@
                         </div>
 
                         <div>
-                            <label class="block text-xs font-bold text-gray-700 mb-2">お問い合わせ内容詳細 <span class="text-red-500">*</span></label>
-                            <textarea name="message" rows="5" required placeholder="想定人数、時期、希望ルート、特殊なご要望などご自由にご記入ください。" class="w-full px-4 py-3 rounded-xl border border-gray-300 text-sm focus:ring-2 focus:ring-brand-900 focus:outline-none"></textarea>
+                            <label for="inquiry-message" class="block text-xs font-bold text-gray-700 mb-2">お問い合わせ内容詳細 <span class="text-red-500">*</span></label>
+                            <textarea name="message" id="inquiry-message" rows="5" required placeholder="想定人数、時期、希望ルート、特殊なご要望などご自由にご記入ください。" class="w-full px-4 py-3 rounded-xl border border-gray-300 text-sm focus:ring-2 focus:ring-brand-900 focus:outline-none"></textarea>
                         </div>
 
                         <div class="text-center pt-2">
@@ -1374,7 +1376,8 @@
                     </div>
                 </div>
 
-                <div class="flex flex-wrap justify-center gap-6 text-gray-300 text-xs">
+                <a href="#home" class="footer-top">ページ上部へ戻る <i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
+                <div class="footer-policies flex flex-wrap justify-center gap-6 text-gray-300 text-xs">
                     <button onclick="openPolicyModal('security')" class="hover:text-gold-400 transition-colors">情報セキュリティ方針</button>
                     <span>・</span>
                     <button onclick="openPolicyModal('privacy')" class="hover:text-gold-400 transition-colors">個人情報保護方針について</button>
@@ -1391,9 +1394,9 @@
     </footer>
 
     <!-- Policy Modal -->
-    <div id="policyModal" class="fixed inset-0 bg-black/60 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
+    <div id="policyModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" class="fixed inset-0 bg-black/60 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
         <div class="bg-white text-gray-800 rounded-2xl max-w-2xl w-full max-h-[80vh] overflow-y-auto p-6 sm:p-8 shadow-2xl relative">
-            <button onclick="closePolicyModal()" class="absolute top-4 right-4 text-gray-400 hover:text-gray-600 text-xl">
+            <button aria-label="閉じる" onclick="closePolicyModal()" class="absolute top-4 right-4 text-gray-400 hover:text-gray-600 text-xl">
                 <i class="fa-solid fa-xmark"></i>
             </button>
             <h3 id="modalTitle" class="font-serif text-xl font-bold text-brand-900 mb-4">規約方針</h3>
@@ -1407,15 +1410,16 @@
     </div>
 
     <!-- LINE Modal -->
-    <div id="lineModal" class="fixed inset-0 bg-black/60 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
+    <div id="lineModal" role="dialog" aria-modal="true" aria-label="スタッフへLINE直接連絡" class="fixed inset-0 bg-black/60 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
         <div class="bg-white text-gray-800 rounded-2xl max-w-md w-full p-6 text-center shadow-2xl relative">
-            <button onclick="closeLineModal()" class="absolute top-4 right-4 text-gray-400 hover:text-gray-600 text-xl">
+            <button aria-label="閉じる" onclick="closeLineModal()" class="absolute top-4 right-4 text-gray-400 hover:text-gray-600 text-xl">
                 <i class="fa-solid fa-xmark"></i>
             </button>
             <div class="w-16 h-16 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center text-3xl mx-auto mb-4">
                 <i class="fa-brands fa-line"></i>
             </div>
             <h3 class="font-serif text-xl font-bold text-gray-900 mb-2">スタッフへLINE直接連絡</h3>
+            <a class="line-direct" href="https://line.me/ti/p/MYQYoL2_ZD"><i class="fa-brands fa-line" aria-hidden="true"></i>LINEで開く</a>
             <p class="text-xs text-gray-600 mb-4">下記のQRコードをLINEアプリで読み取って、スタッフへ直接ご連絡いただけます。</p>
             <img loading="lazy" decoding="async" src="assets/images/line-qr-code.jpg" alt="スタッフへLINE直接連絡するためのQRコード" class="mx-auto mb-6 h-56 w-56 rounded-xl border border-gray-100 object-contain">
             <button onclick="closeLineModal()" class="bg-emerald-600 text-white px-6 py-2.5 rounded-xl font-bold text-xs shadow hover:bg-emerald-700">OK</button>
@@ -1443,15 +1447,27 @@
         const mobileMenu = document.getElementById('mobile-menu');
         const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
 
-        mobileMenuBtn.addEventListener('click', () => {
-            mobileMenu.classList.toggle('hidden');
+        function setMobileMenu(open) {
+            if (mobileMenuBtn.getAttribute('aria-expanded') === String(open)) return;
+            mobileMenu.classList.toggle('hidden', !open);
+            mobileMenuBtn.setAttribute('aria-expanded', String(open));
+            mobileMenuBtn.setAttribute('aria-label', open ? 'メニューを閉じる' : 'メニューを開く');
+            if (open) mobileMenu.scrollTop = 0;
+        }
+        mobileMenuBtn.addEventListener('click', () => setMobileMenu(mobileMenu.classList.contains('hidden')));
+        mobileNavLinks.forEach(link => link.addEventListener('click', () => setMobileMenu(false)));
+        function closeMenuOutside(event) {
+            if (!mobileMenu.contains(event.target) && !mobileMenuBtn.contains(event.target)) setMobileMenu(false);
+        }
+        document.addEventListener('click', closeMenuOutside);
+        document.addEventListener('focusin', closeMenuOutside);
+        document.addEventListener('keydown', event => {
+            if (event.key === 'Escape' && !mobileMenu.classList.contains('hidden')) {
+                setMobileMenu(false);
+                mobileMenuBtn.focus();
+            }
         });
-
-        mobileNavLinks.forEach(link => {
-            link.addEventListener('click', () => {
-                mobileMenu.classList.add('hidden');
-            });
-        });
+        window.matchMedia('(min-width: 1024px)').addEventListener('change', () => setMobileMenu(false));
 
         // Back to top button
         const backToTopButton = document.getElementById('back-to-top');
@@ -1462,7 +1478,7 @@
         window.addEventListener('scroll', updateBackToTopVisibility, { passive: true });
         updateBackToTopVisibility();
         backToTopButton.addEventListener('click', () => {
-            window.scrollTo({ top: 0, behavior: 'smooth' });
+            window.scrollTo({ top: 0 });
         });
 
         // Hero service carousel
@@ -1474,12 +1490,13 @@
         const heroIcon = document.getElementById('hero-icon');
         const heroCount = document.getElementById('hero-count');
         const heroContent = [
-            { label: 'BtoB Hotel Booking', title: 'ウランバートル市内ホテル予約', description: 'ビジネス〜5つ星高級ホテル、地方都市ホテル手配', icon: 'fa-hotel' },
-            { label: 'Air Ticket Booking', title: 'モンゴル関連 航空券手配事業', description: 'MIAT, Aero Mongolia, United Airlines, Hunnu Air等', icon: 'fa-plane-departure' },
-            { label: 'Mongolian Rail Ticket Booking', title: 'モンゴル国営鉄道・シベリア鉄道手配', description: '国際・国内鉄道切符手配、ホテル等へのデリバリー対応', icon: 'fa-train' },
-            { label: 'Rent Car Service', title: 'モンゴル専用車・バス手配事業', description: '45人乗り大型〜ハイエース、4WDジープ・セダンまで完備', icon: 'fa-van-shuttle' },
-            { label: 'モンゴル専門 BtoB ランドオペレーター', title: 'モンゴル手配を確かな経験と現地ネットワークで高品質にサポート!', description: '企画から予約、現地手配・緊急対応まで安心してお任せください。', icon: 'fa-shield-halved' }
+            { label: 'BtoB Hotel Booking', title: 'ウランバートル市内ホテル予約', mobileTitle: ["ウランバートル","市内ホテル予約"], mobileDescription: "ビジネスホテルから5つ星ホテルまで、\n地方都市の宿泊も手配します。", description: 'ビジネス〜5つ星高級ホテル、地方都市ホテル手配', icon: 'fa-hotel' },
+            { label: 'Air Ticket Booking', title: 'モンゴル関連 航空券手配事業', mobileTitle: ["モンゴル関連","航空券手配事業"], mobileDescription: "MIAT、アエロモンゴリア、\nユナイテッド航空、フンヌエアーなど", description: 'MIAT, Aero Mongolia, United Airlines, Hunnu Air等', icon: 'fa-plane-departure' },
+            { label: 'Mongolian Rail Ticket Booking', title: 'モンゴル国営鉄道・シベリア鉄道手配', mobileTitle: ["モンゴル国営鉄道・","シベリア鉄道手配"], mobileDescription: "国内・国際列車の切符を手配し、\nご宿泊先のホテルへお届けします。", description: '国際・国内鉄道切符手配、ホテル等へのデリバリー対応', icon: 'fa-train' },
+            { label: 'Rent Car Service', title: 'モンゴル専用車・バス手配事業', mobileTitle: ["モンゴル専用車・","バス手配事業"], mobileDescription: "大型バスからハイエース、\n四輪駆動車・セダンまでご用意。", description: '45人乗り大型〜ハイエース、4WDジープ・セダンまで完備', icon: 'fa-van-shuttle' },
+            { label: 'モンゴル専門 BtoB ランドオペレーター', title: 'モンゴル手配を確かな経験と現地ネットワークで高品質にサポート!', mobileTitle: ["モンゴル手配を","確かな経験で支援"], mobileDescription: "企画から予約、現地での緊急対応まで\n安心してお任せください。", description: '企画から予約、現地手配・緊急対応まで安心してお任せください。', icon: 'fa-shield-halved' }
         ];
+        const compactHero = window.matchMedia('(max-width: 767px)');
         let activeHeroSlide = 0;
         let heroTimer;
 
@@ -1488,10 +1505,17 @@
             const content = heroContent[activeHeroSlide];
             heroSlides.forEach((slide, slideIndex) => slide.classList.toggle('is-active', slideIndex === activeHeroSlide));
             heroDots.forEach((dot, dotIndex) => dot.setAttribute('aria-current', String(dotIndex === activeHeroSlide)));
-            heroLabel.textContent = content.label;
-            heroTitle.textContent = content.title;
+            heroLabel.textContent = compactHero.matches && activeHeroSlide === 4 ? 'Nature Tours' : content.label;
+            if (compactHero.matches) {
+                const secondLine = document.createElement('span');
+                secondLine.className = 'hero-line';
+                secondLine.textContent = content.mobileTitle[1];
+                heroTitle.replaceChildren(content.mobileTitle[0], secondLine);
+            } else {
+                heroTitle.textContent = content.title;
+            }
             heroTitle.classList.toggle('hero-title-compact', activeHeroSlide === 4);
-            heroDescription.textContent = content.description;
+            heroDescription.textContent = compactHero.matches ? content.mobileDescription : content.description;
             heroIcon.className = `fa-solid ${content.icon}`;
             heroCount.textContent = `${String(activeHeroSlide + 1).padStart(2, '0')} / 05`;
         }
@@ -1506,6 +1530,25 @@
             showHeroSlide(Number(dot.dataset.heroSlide));
             restartHeroTimer();
         }));
+        showHeroSlide(activeHeroSlide);
+        compactHero.addEventListener('change', () => showHeroSlide(activeHeroSlide));
+        const hero = document.getElementById('home');
+        let startTouch;
+        hero.addEventListener('touchstart', event => {
+            const touch = event.touches[0];
+            startTouch = event.touches.length === 1 ? { x: touch.clientX, y: touch.clientY } : null;
+        }, { passive: true });
+        hero.addEventListener('touchend', event => {
+            if (!startTouch) return;
+            const end = event.changedTouches[0];
+            const dx = end.clientX - startTouch.x;
+            const dy = end.clientY - startTouch.y;
+            startTouch = null;
+            if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) {
+                showHeroSlide(activeHeroSlide + (dx < 0 ? 1 : -1));
+                restartHeroTimer();
+            }
+        }, { passive: true });
         restartHeroTimer();
 
         // Business Service Tabs Switcher
@@ -1524,6 +1567,7 @@
 
             // Highlight the matching navigation tab, including when opened from a service card
             const activeButton = Array.from(buttons).find(btn => btn.getAttribute('onclick')?.includes(`'${tabId}'`));
+            buttons.forEach(btn => btn.setAttribute('aria-pressed', String(btn === activeButton)));
             activeButton?.classList.add('active');
             activeButton?.classList.remove('text-gray-600');
         }
@@ -1577,6 +1621,13 @@
         function closeLineModal() {
             document.getElementById('lineModal').classList.add('hidden');
         }
+
+        document.addEventListener('keydown', event => {
+            if (event.key === 'Escape') {
+                closeLineModal();
+                closePolicyModal();
+            }
+        });
 
         // Contact Form Submission via Web3Forms
         async function handleFormSubmit(e) {
