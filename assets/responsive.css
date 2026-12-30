@@ -5,8 +5,8 @@
 .study-link:hover { border-color: #60816e; }
 .guide-page article a.underline { text-underline-offset: .2em; }
 
-/* Kyrgyzstan tour, immediately below the main slideshow. */
-.tour-feature { padding-top: clamp(1.25rem, 3vw, 2.5rem); }
+/* Kyrgyzstan tour below the contact form. */
+.tour-feature { padding-bottom: clamp(1.25rem, 3vw, 2.5rem); }
 .tour-banner {
     display: block;
     position: relative;
