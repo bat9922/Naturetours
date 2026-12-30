@@ -74,7 +74,7 @@ for (const url of reached) {
         const link = new URL(href, url);
         if (link.origin !== origin) continue;
         // Full-size gallery photos are assets, not pages in the sitemap.
-        if (link.pathname.endsWith('.webp') && files.has(link.pathname.slice(1))) continue;
+        if (/\.(?:webp|jpg)$/.test(link.pathname) && files.has(link.pathname.slice(1))) continue;
         const target = origin + link.pathname;
         assert(pages.has(target), url + ' has broken link ' + href);
         if (link.hash) assert(pages.get(target).includes('id="' + link.hash.slice(1) + '"'), url + ' missing anchor ' + href);

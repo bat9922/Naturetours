@@ -156,6 +156,28 @@ html:has(#tour-viewer[open]) { overflow: hidden; }
 .tour-terms { display: grid; grid-template-columns: max-content 1fr; gap: .6rem 2rem; }
 .tour-terms dt { font-weight: 700; color: #13573f; }
 .tour-note { margin-top: 1rem; color: #4b5d53; font-size: .86rem; }
+.tour-shortcuts, .tour-map-links { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.25rem; margin-top: .85rem; }
+.tour-shortcuts a, .tour-map a { color: #14593f; text-decoration: underline; text-underline-offset: .25em; }
+.tour-shortcuts a { padding-block: .35rem; font-size: .9rem; font-weight: 700; }
+.tour-landscapes { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 1.25rem 1rem; margin-top: 1.2rem; }
+.tour-landscapes figure { grid-column: span 3; }
+.tour-landscapes figure:nth-child(n+5) { grid-column: span 2; }
+.tour-landscapes a { display: block; cursor: zoom-in; }
+.tour-landscapes img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: .7rem; }
+.tour-landscapes img[src$=".jpg"] { object-fit: contain; background: #e8e6df; }
+.tour-landscapes figcaption { text-align: center; font-size: .9rem; line-height: 1.6; margin-top: .5rem; }
+.tour-map iframe { width: 100%; height: clamp(20rem, 40vw, 30rem); border-radius: .7rem; margin-top: .8rem; }
+.tour-map-credit { font-size: .78rem; margin-top: .35rem; }
+.tour-map-links { gap: .5rem; }
+.tour-map-links a { background: #eff5f0; border-radius: .45rem; padding: .6rem .9rem; font-size: .875rem; font-weight: 500; text-decoration: none; }
+.tour-map-links a:is(:hover, :focus-visible) { background: #20543f; color: white; }
+@media (max-width: 679px) {
+    .tour-landscapes { grid-template-columns: 1fr; }
+    .tour-landscapes figure:nth-child(n) { grid-column: auto; }
+    .tour-landscapes img { aspect-ratio: auto; }
+    .tour-shortcuts { gap: .3rem .9rem; }
+    .tour-map-links a { font-size: .82rem; padding: .65rem .6rem; }
+}
 .program-actions { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .5rem 1.5rem; margin-top: 1.4rem; }
 .program-actions button { color: #13573f; font-size: .9rem; min-height: 44px; text-decoration: underline; text-underline-offset: .25em; }
 @media (max-width: 1023px) {
