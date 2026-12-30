@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: http://jamotours.com/sitemap.xml
+Sitemap: https://jamotours.com/sitemap.xml
