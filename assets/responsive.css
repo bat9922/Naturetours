@@ -15,7 +15,7 @@
     background: #123d30;
     color: white;
 }
-.tour-banner-copy { align-self: center; padding: clamp(1.6rem, 2.8vw, 2.4rem) 6%; }
+.tour-banner-copy { align-self: center; padding: clamp(1.25rem, 2vw, 1.65rem) 6%; }
 .tour-photos {
     display: grid;
     grid-template-columns: repeat(8, 1fr);
@@ -70,7 +70,7 @@ html:has(#tour-viewer[open]) { overflow: hidden; }
     letter-spacing: .21em;
 }
 .tour-country::before { content: ""; width: 2rem; height: 2px; background: currentColor; }
-.tour-banner h2 { font-size: clamp(1.125rem, 2.85vw, 2.35rem); line-height: 1.45; margin: .55rem 0 1.2rem; }
+.tour-banner h2 { font-size: clamp(1.125rem, 2.85vw, 2.35rem); line-height: 1.45; margin: .55rem 0 .65rem; }
 .tour-cta {
     display: inline-flex;
     align-items: center;
@@ -85,7 +85,97 @@ html:has(#tour-viewer[open]) { overflow: hidden; }
     border-radius: .75rem;
 }
 .tour-cta span { font-size: 1.25rem; line-height: 1; }
-.tour-banner-copy:is(:hover, :focus-visible) .tour-cta { background: #ffda98; }
+.tour-cta:is(:hover, :focus-visible) { background: #ffda98; }
+.tour-dates { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem; font-size: clamp(.875rem, 1.3vw, 1.05rem); font-weight: 700; }
+.tour-dates span { color: #f3c67d; white-space: nowrap; }
+.tour-return { font-size: .82rem; color: #d6e6df; margin-top: .2rem; }
+.tour-booking { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem 1.3rem; margin-top: 1rem; }
+.tour-booking p { font-size: .8rem; }
+.tour-booking strong { font-size: 1.32rem; }
+.tour-program { grid-column: 1 / -1; min-width: 0; }
+.tour-program summary {
+    display: flex;
+    align-items: center;
+    gap: .85rem;
+    padding: 1.05rem 2.6%;
+    background: #20543f;
+    border-top: 1px solid #ffffff36;
+    cursor: pointer;
+    font-weight: 700;
+    list-style: none;
+}
+.tour-program summary::-webkit-details-marker { display: none; }
+.tour-program summary:hover { background: #29664e; }
+.tour-program summary:focus-visible { outline: 3px solid #ffda98; outline-offset: -4px; }
+.tour-program summary svg { color: #ffda98; }
+.tour-program small { margin-left: auto; font-weight: 500; font-size: .875rem; }
+.tour-program summary::after {
+    content: "";
+    width: .7rem;
+    height: .7rem;
+    border: solid #ffda98;
+    border-width: 0 2px 2px 0;
+    transform: translateY(-.15rem) rotate(45deg);
+    margin-inline: .6rem;
+}
+.tour-program[open] summary::after { transform: translateY(.15rem) rotate(225deg); }
+.tour-program .program-hide, .tour-program[open] .program-show { display: none; }
+.tour-program[open] .program-hide { display: inline; }
+.tour-program-body {
+    background: white;
+    color: #263c34;
+    padding: clamp(1.25rem, 3.5vw, 3rem) 4%;
+    border: 1px solid #d7e2dc;
+    border-radius: 0 0 1.25rem 1.25rem;
+    line-height: 1.85;
+    font-size: .95rem;
+    overflow-wrap: anywhere;
+}
+.tour-program-body h3 { font-size: clamp(1.1rem, 2.3vw, 1.8rem); font-weight: 700; line-height: 1.5; }
+.tour-route { margin-top: .3rem; color: #496458; }
+.tour-program-body h4 {
+    font-size: 1.12rem;
+    font-weight: 700;
+    color: #123d30;
+    background: #eff5f0;
+    padding: .55rem 1rem;
+    margin: 1.6rem 0 .7rem;
+    border-left: 4px solid #b88033;
+}
+.tour-days li {
+    display: grid;
+    grid-template-columns: 15% 22% 1fr;
+    gap: 1.25rem;
+    padding: 1.15rem .4rem;
+    border-bottom: 1px solid #d7e2dc;
+}
+.tour-day, .tour-stops { font-size: .9rem; font-variant-numeric: tabular-nums; }
+.tour-day strong, .tour-days .section-title { display: block; color: #13573f; font-size: 1rem; }
+.tour-stops { font-weight: 500; }
+.tour-meals { margin-top: .5rem; font-size: .85rem; color: #475f53; }
+.tour-terms { display: grid; grid-template-columns: max-content 1fr; gap: .6rem 2rem; }
+.tour-terms dt { font-weight: 700; color: #13573f; }
+.tour-note { margin-top: 1rem; color: #4b5d53; font-size: .86rem; }
+.program-actions { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .5rem 1.5rem; margin-top: 1.4rem; }
+.program-actions button { color: #13573f; font-size: .9rem; min-height: 44px; text-decoration: underline; text-underline-offset: .25em; }
+@media (max-width: 1023px) {
+    .tour-days li { grid-template-columns: 30% 1fr; gap: .5rem 1rem; }
+    .tour-day { grid-column: 1 / -1; }
+    .tour-day strong { display: inline; margin-right: .5rem; }
+}
+@media (max-width: 679px) {
+    .tour-program summary { display: grid; grid-template-columns: auto 1fr auto; gap: .25rem .6rem; padding: 1rem 5%; font-size: clamp(.84rem, 3.85vw, 1rem); }
+    .tour-program summary svg { width: 1.1rem; }
+    .tour-program summary::after { grid-area: 1 / 3 / 3 / 4; margin-inline: .2rem; }
+    .tour-program small { grid-column: 2; margin-left: 0; font-size: .8rem; }
+    .tour-program-body { font-size: .9rem; padding-inline: 5%; }
+    .tour-days li { display: block; padding: 1rem 0; }
+    .tour-stops { margin-block: .35rem .6rem; font-weight: 700; }
+    .tour-terms { display: block; }
+    .tour-terms dt { margin-top: .8rem; }
+    .tour-booking { margin-top: .6rem; }
+    .tour-dates { font-size: clamp(.75rem, 3.6vw, .94rem); }
+}
 @media (max-width: 899px) {
     .tour-cta { gap: .55rem; padding-inline: .8rem; }
     .tour-photos {
@@ -98,7 +188,7 @@ html:has(#tour-viewer[open]) { overflow: hidden; }
     .tour-banner { grid-template-columns: 1fr; }
     .tour-photos { grid-row: 1; aspect-ratio: 1; }
     .tour-banner-copy { padding: 1.2rem clamp(1rem, 5vw, 1.6rem) 1.35rem; }
-    .tour-banner h2 { font-size: clamp(1.125rem, 5.5vw, 1.65rem); margin: .35rem 0 1rem; }
+    .tour-banner h2 { font-size: clamp(1.125rem, 5.5vw, 1.65rem); margin: .35rem 0 .55rem; }
     .tour-cta { width: 100%; padding-inline: .65rem; }
 }
 
