@@ -408,6 +408,22 @@
         <div class="absolute bottom-0 left-0 right-0 h-12 bg-gradient-to-t from-sand to-transparent"></div>
     </section>
 
+    <aside aria-labelledby="kyrgyzstan-title" class="bg-white">
+        <div class="tour-feature max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <a id="kyrgyzstan-tour" class="tour-banner" href="#inquiryForm">
+                <img src="assets/images/kyrgyzstan-butterfly-1440.webp"
+                     srcset="assets/images/kyrgyzstan-butterfly-800.webp 800w, assets/images/kyrgyzstan-butterfly-1440.webp 1440w"
+                     sizes="(max-width: 679px) 100vw, (min-width: 1280px) 790px, 65vw"
+                     width="1440" height="554" alt="" decoding="async" fetchpriority="low">
+                <div class="tour-banner-copy">
+                    <span class="tour-country" lang="en">Kyrgyzstan</span>
+                    <h2 id="kyrgyzstan-title" class="font-serif font-bold">キルギスの昆虫採集ツアー</h2>
+                    <span class="tour-cta">ツアーについて相談する <span aria-hidden="true">→</span></span>
+                </div>
+            </a>
+        </div>
+    </aside>
+
     <!-- Core 6 Service Highlights Bar -->
     <section class="service-overview py-12 bg-white border-b border-gray-200">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -1264,6 +1280,7 @@
                                 <option value="シベリア鉄道予約">シベリア鉄道・モンゴル国内鉄道予約</option>
                                 <option value="専用車・バス手配">専用車・バス手配</option>
                                 <option value="訪日インバウンド">モンゴルからの訪日（インバウンド）手配</option>
+                                <option value="キルギスの昆虫採集ツアー">キルギスの昆虫採集ツアー</option>
                                 <option value="その他">その他のお問い合わせ</option>
                             </select>
                         </div>
@@ -1616,6 +1633,10 @@
                 closeLineModal();
                 closePolicyModal();
             }
+        });
+
+        document.getElementById('kyrgyzstan-tour').addEventListener('click', () => {
+            document.getElementById('inquiry-type').value = 'キルギスの昆虫採集ツアー';
         });
 
         // Contact Form Submission via Web3Forms

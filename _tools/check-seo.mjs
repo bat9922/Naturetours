@@ -5,6 +5,7 @@ import assert from 'node:assert/strict';
 const read = file => readFileSync(file, 'utf8');
 const origin = 'https://' + read('CNAME').trim();
 const urls = [...read('sitemap.xml').matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]);
+const lastModified = new Map([...read('sitemap.xml').matchAll(/<loc>([^<]+)<\/loc>\s*<lastmod>([0-9-]+)<\/lastmod>/g)].map(m => [m[1], m[2]]));
 const files = new Set(readdirSync('assets', { recursive: true }).map(f => 'assets/' + f.replaceAll('\\', '/')));
 files.add('favicon.png');
 const pages = new Map();
@@ -31,7 +32,7 @@ for (const file of readdirSync('.').filter(f => f.endsWith('.html'))) {
     }
     if (/<meta name="robots" content="[^"]*noindex/i.test(html)) continue;
     assert.equal(canonical, url, file);
-    const heading = one(/<h1\b[^>]*>(.*?)<\/h1>/gs).replace(/<span class="guide-phrase">|<\/span>/g, '');
+    const heading = one(/<h1\b[^>]*>(.*?)<\/h1>/gs).replace(/<span(?: class="guide-phrase")?>|<\/span>/g, '');
     const title = one(/<title>([^<]+)<\/title>/g);
     const desc = one(/<meta name="description" content="([^"]+)"/g);
     assert(heading && title && desc && !titles.has(title) && !descriptions.has(desc), file);
@@ -40,6 +41,8 @@ for (const file of readdirSync('.').filter(f => f.endsWith('.html'))) {
     assert.equal(one(/property="og:url" content="([^"]+)"/g), url);
     assert.equal(one(/property="og:title" content="([^"]+)"/g), title);
     assert.equal(one(/property="og:description" content="([^"]+)"/g), desc);
+    assert.equal(one(/name="twitter:title" content="([^"]+)"/g), title);
+    assert.equal(one(/name="twitter:description" content="([^"]+)"/g), desc);
     const image = one(/property="og:image" content="([^"]+)"/g);
     const graph = JSON.parse(one(/<script type="application\/ld\+json">([\s\S]+?)<\/script>/g))['@graph'];
     const entity = type => graph.find(e => e['@type'] === type);
@@ -50,6 +53,10 @@ for (const file of readdirSync('.').filter(f => f.endsWith('.html'))) {
     assert.equal(page.headline, heading);
     assert.equal(page.publisher['@id'], entity('Organization')['@id']);
     if (file !== 'index.html') {
+        const date = one(/<time datetime="(\d{4}-\d{2}-\d{2})"/g);
+        assert.equal(page.dateModified ?? page.datePublished, date, file);
+        assert.equal(lastModified.get(url), date, file + ' sitemap date differs from article');
+        assert.equal(page.author['@id'], entity('Organization')['@id']);
         assert.equal(entity('BreadcrumbList').itemListElement.at(-1).item, url);
     }
     for (const src of [image, entity('Organization').logo, ...Array.from(html.matchAll(/(?:src|href)="(assets\/[^"]+|favicon\.png)"/g), m => m[1]),

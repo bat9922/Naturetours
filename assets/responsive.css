@@ -4,6 +4,69 @@
 .study-link > span { flex: none; text-underline-offset: .25em; }
 .study-link:hover { border-color: #60816e; }
 .guide-page article a.underline { text-underline-offset: .2em; }
+
+/* Kyrgyzstan tour, immediately below the main slideshow. */
+.tour-feature { padding-top: clamp(1.25rem, 3vw, 2.5rem); }
+.tour-banner {
+    display: block;
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    border-radius: 1.25rem;
+    background: #123d30;
+    color: white;
+}
+.tour-banner img, .tour-banner::before {
+    position: absolute;
+    inset: 0 0 0 auto;
+    width: 65%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 67% 50%;
+    z-index: -2;
+}
+.tour-banner::before {
+    content: "";
+    z-index: -1;
+    background: linear-gradient(90deg, #123d30 0%, #123d30db 12%, transparent 48%);
+}
+.tour-banner-copy { padding: clamp(1.6rem, 2.8vw, 2.4rem) 4%; }
+.tour-country {
+    display: flex;
+    align-items: center;
+    gap: .8rem;
+    color: #f3c67d;
+    text-transform: uppercase;
+    font-size: .74rem;
+    font-weight: 700;
+    letter-spacing: .21em;
+}
+.tour-country::before { content: ""; width: 2rem; height: 2px; background: currentColor; }
+.tour-banner h2 { font-size: clamp(1.48rem, 3vw, 2.35rem); line-height: 1.45; margin: .55rem 0 1.2rem; }
+.tour-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    min-height: 46px;
+    padding: .65rem 1.35rem;
+    background: #efbf73;
+    color: #102d23;
+    font-size: .925rem;
+    font-weight: 700;
+    border-radius: .75rem;
+}
+.tour-cta span { font-size: 1.25rem; line-height: 1; }
+.tour-banner:is(:hover, :focus-visible) .tour-cta { background: #ffda98; }
+.tour-banner:focus-visible { outline: 3px solid #195b47; outline-offset: 4px; }
+@media (max-width: 679px) {
+    .tour-banner img { position: static; width: 100%; height: auto; max-height: 12rem; }
+    .tour-banner::before { display: none; }
+    .tour-banner-copy { padding: 1.2rem clamp(1rem, 5vw, 1.6rem) 1.35rem; }
+    .tour-banner h2 { font-size: clamp(1.125rem, 5.5vw, 1.65rem); margin: .35rem 0 1rem; }
+    .tour-cta { width: 100%; padding-inline: .65rem; }
+}
+
 @media (max-width: 1023px) {
     html { scroll-padding-top: 5rem; }
     .site-header { background: white; }
@@ -105,10 +168,6 @@
     .phone-link { display: none; }
     #strengths .strength-card-face { padding: 1.25rem; }
 }
-.study-link { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; }
-.study-link > span { flex: none; text-underline-offset: .25em; }
-.study-link:hover { border-color: #60816e; }
-.guide-page article a.underline { text-underline-offset: .2em; }
 @media (max-width: 1023px) {
     #home .hero-dot { background: transparent; width: 44px; height: 44px; display: grid; place-items: center; }
     .hero-dot::before { content: ""; width: 80%; height: 3px; background: #ffffff61; border-radius: 2px; }
@@ -306,7 +365,7 @@
     .guide-page article section { padding: 1.15rem; }
     .guide-page article section a { width: 100%; text-align: center; padding-inline: .5rem; }
     .guide-page nav:last-child a { min-height: 44px; padding-block: .75rem; }
-    .guide-page footer a { display: block; padding: .75rem; }
+    .guide-page > footer a { display: block; padding: .75rem; }
 }
 @media (max-width: 359px) {
     .site-brand { gap: .2rem; }
