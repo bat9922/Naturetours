@@ -154,7 +154,6 @@ html:has(#tour-viewer[open]) { overflow: hidden; }
 }
 .tour-day, .tour-stops { align-self: center; text-align: center; font-size: .9rem; font-variant-numeric: tabular-nums; }
 .tour-day strong, .tour-days .section-title { display: block; color: #13573f; font-size: 1rem; }
-#kyrgyzstan-day-1 .tour-day strong { color: inherit; }
 #kyrgyzstan-day-1 .tour-day strong::target-text { background-color: transparent; color: currentColor; }
 .tour-stops { font-weight: 500; }
 .tour-meals { margin-top: .5rem; font-size: .85rem; color: #475f53; }
