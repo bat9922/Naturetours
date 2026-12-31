@@ -216,7 +216,6 @@ html:has(#tour-viewer[open]) { overflow: hidden; }
     box-shadow: 0 1px 2px #0002;
 }
 .tour-map-key { margin: .7rem 0 .35rem; font-size: .875rem; color: #9c211e; font-weight: 700; }
-.tour-map-credit { font-size: .82rem; margin-top: .5rem; }
 @container (max-width: 801px) {
     /* Scale the map and its labels together so all six stops fit on phones. */
     .tour-map-canvas { min-width: clamp(660px, 225cqw, 800px); }
