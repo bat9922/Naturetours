@@ -203,6 +203,14 @@ html:has(#tour-viewer[open]) { overflow: hidden; }
 @media (min-width: 960px) {
     .tour-landscapes { grid-template-columns: repeat(10, minmax(0, 1fr)); }
 }
+.central-photos { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.central-south-label { grid-column: 1 / -1; margin-top: .6rem; color: #496458; font-size: .85rem; font-weight: 700; }
+@media (min-width: 800px) {
+    .central-photos { grid-template-columns: repeat(8, minmax(0, 1fr)); }
+}
+.central-credits { margin-top: .6rem; color: #496458; font-size: .8rem; }
+.central-credits a { text-decoration: underline; text-underline-offset: .2em; }
+.central-map { display: block; width: 100%; height: clamp(17rem, 42vw, 28rem); margin: 1rem 0 .5rem; border: 1px solid #c7c8b9; border-radius: .7rem; }
 .tour-map { container-type: inline-size; }
 .tour-map-scroll { overflow-x: auto; border: 1px solid #c7c8b9; border-radius: .7rem; background: #f4f1e7; }
 .tour-map-center:not([hidden]) {
