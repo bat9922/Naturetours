@@ -53,7 +53,7 @@ for (const file of readdirSync('.').filter(f => f.endsWith('.html'))) {
     assert.equal(page.headline, heading);
     assert.equal(page.publisher['@id'], entity('Organization')['@id']);
     if (file !== 'index.html') {
-        const date = one(/<time datetime="(\d{4}-\d{2}-\d{2})"/g);
+        const date = one(/(?:<time datetime|<meta property="article:modified_time" content)="(\d{4}-\d{2}-\d{2})"/g);
         assert.equal(page.dateModified ?? page.datePublished, date, file);
         assert.equal(lastModified.get(url), date, file + ' sitemap date differs from article');
         assert.equal(page.author['@id'], entity('Organization')['@id']);
