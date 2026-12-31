@@ -72,6 +72,8 @@ html:has(#tour-viewer[open]) { overflow: hidden; }
 #tour-viewer img { flex: 1; min-height: 0; width: 100%; object-fit: contain; }
 .viewer-caption { text-align: center; font-size: .9rem; line-height: 1.5; padding-top: .5rem; }
 .viewer-caption:empty { display: none; }
+.viewer-credit { text-align: center; font-size: .8rem; color: #d7e2dc; }
+.viewer-credit a { text-decoration: underline; text-underline-offset: .2em; }
 .viewer-controls { display: flex; align-items: center; justify-content: center; gap: .75rem; padding-top: .65rem; }
 .viewer-controls span { min-width: 4rem; text-align: center; font-variant-numeric: tabular-nums; }
 .viewer-controls button {
@@ -212,11 +214,44 @@ html:has(#tour-viewer[open]) { overflow: hidden; }
 .tour-species-name { word-break: keep-all; }
 .tour-photo-name i { display: block; margin-top: .1rem; color: #496458; font-family: Georgia, serif; font-weight: 400; }
 .tour-landscapes a:is(:hover, :focus-visible) { outline: 2px solid #13573f; outline-offset: 1px; }
-.central-south-label { grid-column: 1 / -1; margin-top: .6rem; color: #496458; font-size: .85rem; font-weight: 700; }
-.central-credits { margin-top: .6rem; color: #496458; font-size: .8rem; }
-.central-credits a { text-decoration: underline; text-underline-offset: .2em; }
-.central-map { display: block; width: 100%; height: clamp(17rem, 42vw, 28rem); margin: 1rem 0 .5rem; border: 1px solid #c7c8b9; border-radius: .7rem; }
 .tour-map { container-type: inline-size; }
+.central-map {
+    overflow: hidden;
+    border: 1px solid #c7c8b9;
+    border-radius: .7rem;
+    background: #f4f1e7;
+}
+.central-relief { display: block; width: 100%; font-family: Arial, sans-serif; font-weight: 700; }
+.central-inset { transform: translate(974px, 16px); }
+.central-narrow { display: none; }
+.central-region, .central-places {
+    paint-order: stroke fill;
+    stroke: #fffcf1;
+    stroke-linejoin: round;
+    stroke-width: 6px;
+}
+.central-region { fill: #62625d; font-size: 27px; stroke: #fffcf1bb; }
+.central-places { fill: #191d19; font-size: 27px; }
+@container (max-width: 790px) {
+    .central-places { font-size: 31px; }
+}
+@container (max-width: 630px) {
+    /* Show the central 900 map units, keeping the nine stops visible. */
+    .central-relief { width: 150%; max-width: none; margin-left: -25%; }
+    .central-wide { display: none; }
+    .central-narrow { display: inline; }
+    .central-north { transform: translateX(216px); }
+    .central-inset { transform: translate(805px, 16px) scale(.84); }
+    .central-kara { transform: translate(100px, 41px); }
+    .central-moldo { transform: translate(122px, 41px); }
+    .central-leaders { stroke-width: 3.5px; }
+    .central-places { font-size: 34px; }
+}
+@container (max-width: 400px) {
+    .central-map { margin-inline: -3%; }
+    .central-places { font-size: 37px; }
+    .central-markers circle { r: 11px; }
+}
 .tour-map-scroll { overflow-x: auto; border: 1px solid #c7c8b9; border-radius: .7rem; background: #f4f1e7; }
 .tour-map-center:not([hidden]) {
     display: flex;
