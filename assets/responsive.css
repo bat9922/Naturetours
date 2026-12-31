@@ -50,7 +50,7 @@
     height: 100%;
     object-fit: cover;
 }
-.tour-photos .tour-photo-detail, .tour-landscapes .tour-photo-detail { width: 134%; height: 134%; max-width: none; right: 0; bottom: 0; }
+.tour-photos .tour-photo-detail { width: 134%; height: 134%; max-width: none; right: 0; bottom: 0; }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
     .tour-photos img { transition: transform .25s ease; }
     .tour-photos a:hover img { transform: scale(1.07); }
@@ -190,24 +190,29 @@ html:has(#tour-viewer[open]) { overflow: hidden; }
 .tour-photo-hint { display: flex; align-items: center; gap: .4rem; font-size: .85rem; color: #496458; }
 .tour-landscapes {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: clamp(.35rem, .85vw, .7rem);
+    grid-template-columns: repeat(auto-fit, minmax(min(47%, 10rem), 1fr));
+    gap: 1rem clamp(.5rem, 1vw, .8rem);
     margin-top: .65rem;
 }
-.tour-landscapes a { position: relative; overflow: hidden; aspect-ratio: 1; border-radius: .45rem; cursor: zoom-in; background: #eff5f0; }
-.tour-landscapes img { position: absolute; width: 100%; height: 100%; object-fit: cover; }
+.tour-landscapes a { min-width: 0; border-radius: .45rem; cursor: zoom-in; }
+.tour-thumbnail, .tour-landscapes a > img {
+    display: block;
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: .45rem;
+    background: #eff5f0;
+}
+.tour-thumbnail img { position: absolute; width: 100%; height: 100%; object-fit: cover; }
+.tour-photo-name { display: block; margin-top: .4rem; color: #143e30; text-align: center; font-size: .82rem; font-weight: 500; line-height: 1.45; text-wrap: balance; }
+.tour-species-name { word-break: keep-all; }
+.tour-photo-name i { display: block; margin-top: .1rem; color: #496458; font-family: Georgia, serif; font-weight: 400; }
 .tour-landscapes a:is(:hover, :focus-visible) { outline: 2px solid #13573f; outline-offset: 1px; }
-@media (min-width: 480px) {
-    .tour-landscapes { grid-template-columns: repeat(5, minmax(0, 1fr)); }
-}
-@media (min-width: 960px) {
-    .tour-landscapes { grid-template-columns: repeat(10, minmax(0, 1fr)); }
-}
-.central-photos { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .central-south-label { grid-column: 1 / -1; margin-top: .6rem; color: #496458; font-size: .85rem; font-weight: 700; }
-@media (min-width: 800px) {
-    .central-photos { grid-template-columns: repeat(8, minmax(0, 1fr)); }
-}
 .central-credits { margin-top: .6rem; color: #496458; font-size: .8rem; }
 .central-credits a { text-decoration: underline; text-underline-offset: .2em; }
 .central-map { display: block; width: 100%; height: clamp(17rem, 42vw, 28rem); margin: 1rem 0 .5rem; border: 1px solid #c7c8b9; border-radius: .7rem; }
