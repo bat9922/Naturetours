@@ -274,7 +274,7 @@
         }
     </style>
     <noscript><style>.tab-content.hidden {display:block;margin-top:2rem} .tab-btn {display:none}</style></noscript>
-    <link rel="stylesheet" href="assets/responsive.css?v=kg2027-tian-shan">
+    <link rel="stylesheet" href="assets/responsive.css?v=kg2027-tours">
 </head>
 <body class="font-sans text-gray-800 bg-sand leading-relaxed antialiased selection:bg-gold-500 selection:text-white">
 
@@ -1293,7 +1293,7 @@
                 <div class="tour-banner-copy">
                     <span class="tour-country">KYRGYZ正規昆虫採集</span>
                     <div class="tour-offer">
-                        <h2 id="kyrgyzstan-title" class="font-serif font-bold"><span>キルギス最南部</span><span>昆虫採集と観察ツアー</span></h2>
+                        <h2 id="kyrgyzstan-title" class="font-serif font-bold"><a href="kyrgyzstan-south-insect-tour.html"><span>キルギス最南部</span><span>昆虫採集と観察ツアー</span></a></h2>
                         <p class="tour-dates">2027年7月6日（火）〜7月15日（木）<span>10日間</span></p>
                         <p class="tour-return">7月16日（金）日本帰着予定</p>
                         <div class="tour-booking">
@@ -1302,7 +1302,7 @@
                         </div>
                     </div>
                     <div class="tour-offer">
-                        <h2 id="kyrgyzstan-central-title" class="font-serif font-bold"><span>キルギス中部天山山脈</span><span>昆虫採集ツアー</span></h2>
+                        <h2 id="kyrgyzstan-central-title" class="font-serif font-bold"><a href="kyrgyzstan-central-insect-tour.html"><span>キルギス中部天山山脈</span><span>昆虫採集ツアー</span></a></h2>
                         <p class="tour-dates">2027年7月15日（木）～7月22日（木）<span>8日間</span></p>
                         <div class="tour-booking">
                             <p><strong>650,000円</strong> / お一人様</p>
@@ -1383,6 +1383,7 @@
                         <div class="tour-shortcuts">
                             <a href="#kyrgyzstan-photos">風景・昆虫の写真 ↓</a>
                             <a href="#kyrgyzstan-map">エリア地図 ↓</a>
+                            <a href="kyrgyzstan-south-insect-tour.html">このツアーの詳細ページ →</a>
                         </div>
                         <h4>旅行日程</h4>
                         <ol class="tour-days">
@@ -1594,6 +1595,7 @@
                         <div class="tour-shortcuts">
                             <a href="#kyrgyzstan-central-photos">風景・昆虫の写真 ↓</a>
                             <a href="#kyrgyzstan-central-map">エリア地図 ↓</a>
+                            <a href="kyrgyzstan-central-insect-tour.html">このツアーの詳細ページ →</a>
                         </div>
                         <h4>旅行日程</h4>
                         <ol class="tour-days">
@@ -2163,6 +2165,10 @@
         });
 
         const tour = document.getElementById('kyrgyzstan-tour');
+        const requestedTour = new URLSearchParams(location.search).get('tour');
+        if (requestedTour === 'kyrgyzstan-south' || requestedTour === 'kyrgyzstan-central') {
+            document.getElementById('inquiry-' + requestedTour).selected = true;
+        }
         tour.querySelectorAll('[data-inquiry]').forEach(link => {
             link.addEventListener('click', () => {
                 document.getElementById(link.dataset.inquiry).selected = true;

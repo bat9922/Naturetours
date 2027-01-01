@@ -97,6 +97,7 @@ html:has(#tour-viewer[open]) { overflow: hidden; }
 .tour-country::before { content: ""; width: 2rem; height: 2px; background: currentColor; }
 .tour-banner h2 { font-size: clamp(1rem, 5.75cqw, 1.65rem); line-height: 1.45; margin: .55rem 0 .65rem; }
 .tour-banner h2 span { display: inline-block; }
+.tour-banner h2 a:is(:hover, :focus-visible) { text-decoration: underline; text-underline-offset: .2em; }
 .tour-cta {
     display: inline-flex;
     align-items: center;
@@ -162,7 +163,7 @@ html:has(#tour-viewer[open]) { overflow: hidden; }
 }
 .tour-program-body h3 { font-size: clamp(1.1rem, 2.3vw, 1.8rem); font-weight: 700; line-height: 1.5; }
 .tour-route { margin-top: .3rem; color: #496458; }
-.tour-program-body h4 {
+.tour-program-body :is(h2, h4) {
     font-size: 1.12rem;
     font-weight: 700;
     color: #123d30;
@@ -236,7 +237,7 @@ html:has(#tour-viewer[open]) { overflow: hidden; }
     .central-places { font-size: 31px; }
 }
 @container (max-width: 630px) {
-    /* Show the central 900 map units, keeping the nine stops visible. */
+    /* Show the central 900 map units, keeping all stops visible. */
     .central-relief { width: 150%; max-width: none; margin-left: -25%; }
     .central-wide { display: none; }
     .central-narrow { display: inline; }

@@ -46,13 +46,26 @@ for (const file of readdirSync('.').filter(f => f.endsWith('.html'))) {
     const image = one(/property="og:image" content="([^"]+)"/g);
     const graph = JSON.parse(one(/<script type="application\/ld\+json">([\s\S]+?)<\/script>/g))['@graph'];
     const entity = type => graph.find(e => e['@type'] === type);
-    const page = entity(file === 'index.html' ? 'WebPage' : 'Article');
+    const isTour = /^kyrgyzstan-(south|central)-insect-tour\.html$/.test(file);
+    const page = entity(file === 'index.html' || isTour ? 'WebPage' : 'Article');
     assert.equal(page.url, url);
     assert.equal(page.image, image);
     assert.equal(page.description, desc);
     assert.equal(page.headline, heading);
     assert.equal(page.publisher['@id'], entity('Organization')['@id']);
-    if (file !== 'index.html') {
+    if (isTour) {
+        const trip = entity('TouristTrip');
+        assert.equal(page.mainEntity['@id'], trip['@id']);
+        assert.equal(trip.url, url);
+        assert.equal(trip.name, heading);
+        assert.equal(trip.provider['@id'], page.publisher['@id']);
+        assert.equal(trip.offers.priceCurrency, 'JPY');
+        assert(html.includes(trip.offers.price.toLocaleString('ja-JP') + '円'));
+        assert.equal(trip.offers.validThrough, one(/<time datetime="([^"]+)"/g));
+        assert.equal(entity('BreadcrumbList').itemListElement.at(-1).item, url);
+        assert(html.includes('<ol class="tour-days">') && html.includes('class="tour-map"'));
+        assert(lastModified.has(url));
+    } else if (file !== 'index.html') {
         const date = one(/(?:<time datetime|<meta property="article:modified_time" content)="(\d{4}-\d{2}-\d{2})"/g);
         assert.equal(page.dateModified ?? page.datePublished, date, file);
         assert.equal(lastModified.get(url), date, file + ' sitemap date differs from article');
